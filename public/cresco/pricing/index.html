@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Tabs — أسعار الشركاء</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500&family=Readex+Pro:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clear partner price sheet, honest and calm
+   IDEA: a menu of fixed packages, each a glass card with price, inclusions, delivery time and a worked example
+   PICTURE: tabbed price cards with a count-up price, Two Tabs liquid glass
+   COLOUR and TYPE: Two Tabs tokens (#0a0a0c, mint #2fcf9f, saffron #f5b544); Readex Pro + IBM Plex Sans Arabic
+   LAYOUT: glass nav, hero, tabs (مواقع / أوتوميشن / سيستمات), not-included + terms, contact */
+:root{color-scheme:dark;--paper:#0a0a0c;--ink:#f5f5f7;--ink2:#b4b4ba;--muted:#86868b;--accent:#2fcf9f;--accent2:#5fe0bd;--saffron:#f5b544;--wa:#25d366;--ease:cubic-bezier(.16,1,.3,1)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--paper);scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);font:17px/1.75 'IBM Plex Sans Arabic',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:'Readex Pro',system-ui,sans-serif;line-height:1.2;text-wrap:balance;margin:0}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:10px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.ambient{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.ambient i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:drift 26s ease-in-out infinite}
+@keyframes drift{50%{transform:translate3d(4vw,-5vh,0) scale(1.12)}}
+.glass{position:relative;background:linear-gradient(155deg,rgb(255 255 255/.10),rgb(255 255 255/.03) 45%,rgb(255 255 255/.05));-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);border:1px solid rgb(255 255 255/.12);box-shadow:inset 0 1px 0 rgb(255 255 255/.22),0 24px 60px -24px rgb(0 0 0/.65)}
+.glass::before{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 60% at 30% -10%,rgb(255 255 255/.16),transparent 55%)}
+.soft{background:rgb(255 255 255/.05);border:1px solid rgb(255 255 255/.09)}
+header{position:fixed;inset-inline:0;top:12px;z-index:40;padding:0 12px}
+nav{max-width:1080px;margin:0 auto;height:56px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-radius:999px;padding-inline:20px 8px;background:rgb(22 22 24/.55);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);border:1px solid rgb(255 255 255/.10)}
+.brand{font:700 1.05rem 'Readex Pro';white-space:nowrap}.brand span{color:var(--saffron)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;font:500 .95rem 'Readex Pro';transition:transform .4s var(--ease);white-space:nowrap}
+.btn:hover{transform:scale(1.03)}.btn:active{transform:scale(.95)}
+.solid{background:var(--ink);color:var(--paper)}.wa{background:var(--wa);color:#04140a}
+.hero{padding:132px 0 10px;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:6px 16px;font-size:.9rem;color:var(--ink2)}
+h1{margin-top:24px;font-size:clamp(2.3rem,7vw,4.4rem);font-weight:700;line-height:1.1}
+h1 .m{color:var(--muted)}
+.lead{max-width:640px;margin:18px auto 0;color:var(--ink2);font-size:clamp(1rem,3.2vw,1.15rem)}
+.rise{animation:rise .9s var(--ease) both;animation-delay:var(--d,0ms)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.tabs{position:sticky;top:78px;z-index:30;margin:44px auto 0;display:flex;gap:6px;justify-content:center;padding:6px;border-radius:999px;width:max-content;max-width:100%;background:rgb(22 22 24/.6);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid rgb(255 255 255/.1)}
+.tabs button{min-height:44px;padding:0 20px;border-radius:999px;font:500 .95rem 'Readex Pro';color:var(--ink2);transition:.35s var(--ease)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.panel{margin-top:30px}
+.panel[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;list-style:none;margin:0;padding:0}
+.card{height:100%;border-radius:30px;padding:26px;display:flex;flex-direction:column;animation:pop .6s var(--ease) both;animation-delay:calc(var(--i)*70ms)}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.98)}}
+.card h3{font-size:1.2rem}
+.en{font-size:.8rem;color:var(--muted);direction:ltr;text-align:end;margin-top:2px}
+.price{margin-top:16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font:700 clamp(1.9rem,6vw,2.4rem) 'Readex Pro';color:var(--accent2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.price small{color:var(--muted);font-size:.85rem;white-space:nowrap}
+.time{display:inline-flex;align-self:flex-start;margin-top:10px;font-size:.8rem;padding:3px 12px;border-radius:999px;background:rgb(245 181 68/.13);color:var(--saffron)}
+.card ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:7px;color:var(--ink2);font-size:.94rem}
+.card li{display:grid;grid-template-columns:18px 1fr;gap:8px}
+.card li::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent);margin-top:.7em}
+.ex{margin-top:auto;padding-top:16px}
+.ex p{margin:0;padding:12px 14px;border-radius:16px;font-size:.88rem;color:var(--ink2);background:rgb(255 255 255/.04);border:1px solid rgb(255 255 255/.07)}
+.ex span{color:var(--saffron);font-family:'Readex Pro'}
+section{padding-top:clamp(60px,9vw,110px)}
+.sh{text-align:center;max-width:700px;margin:0 auto}
+.sh h2{font-size:clamp(1.7rem,4.6vw,2.6rem)}
+.sh p{color:var(--ink2);margin:12px 0 0}
+.two{margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.box{border-radius:28px;padding:24px}
+.box h3{font-size:1.1rem}
+.box ul{margin:12px 0 0;padding-inline-start:20px;color:var(--ink2);display:grid;gap:6px}
+.final{margin:clamp(60px,9vw,110px) auto 0;max-width:860px;border-radius:36px;padding:clamp(30px,6vw,56px);text-align:center}
+.final h2{font-size:clamp(1.7rem,4.6vw,2.5rem)}
+.final p{color:var(--ink2);max-width:540px;margin:12px auto 0}
+.ctas{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:44px 16px 36px}
+.reveal{opacity:0;transform:translateY(26px);transition:1s var(--ease);transition-delay:var(--d,0ms)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:700px){.tabs{top:74px}.tabs button{padding:0 14px;font-size:.88rem}.ambient i{animation:none;filter:blur(60px)}.glass{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true">
+  <i style="width:46vw;height:46vw;top:-12vw;inset-inline-start:-8vw;background:#1f7a62"></i>
+  <i style="width:38vw;height:38vw;top:30vh;inset-inline-end:-12vw;background:#7a5a1f;animation-delay:-9s"></i>
+  <i style="width:40vw;height:40vw;bottom:-14vw;inset-inline-start:22vw;background:#243b7a;animation-delay:-17s;opacity:.4"></i>
+</div>
+<header><nav aria-label="التنقل">
+  <a class="brand" href="../">Two Tabs <span>×</span> Cresco</a>
+  <a class="btn solid" href="#contact" data-go="contact">نتكلم</a>
+</nav></header>
+
+<main>
+  <div class="wrap hero">
+    <p class="pill soft rise">أسعار الشركاء · سارية لحد ٣١ ديسمبر ٢٠٢٦</p>
+    <h1 class="rise" style="--d:80ms">أسعار واضحة،<br><span class="m">من غير مفاجآت.</span></h1>
+    <p class="lead rise" style="--d:160ms">دي أسعار Two Tabs لـ Cresco كشريك. كل باقة مكتوب فيها بتشمل إيه، وبتتسلم في قد إيه، ومثال عليها. المشروع اللي أكبر من الباقة بنسعّره بعد ما نفهم المطلوب.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="أنواع الخدمات" id="tabs"></div>
+    <div id="panels"></div>
+
+    <section id="terms">
+      <div class="sh reveal"><h2>لازم يبقى واضح</h2><p>عشان السعر يفضل زي ما هو لحد التسليم.</p></div>
+      <div class="two">
+        <div class="box glass reveal"><h3>مش داخل في السعر</h3><ul>
+          <li>الدومين والاستضافة المدفوعة، لو العميل محتاجهم</li>
+          <li>اشتراك المنصات زي Shopify أو EasyOrders</li>
+          <li>رسوم رسايل واتساب لـ Meta، بتتحاسب بالرسالة على العميل</li>
+          <li>كتابة المحتوى والتصوير، لو مش جاهزين</li>
+        </ul></div>
+        <div class="box glass reveal" style="--d:90ms"><h3>طريقة الشغل</h3><ul>
+          <li>٥٠٪ مقدم و٥٠٪ عند التسليم</li>
+          <li>جولتين تعديلات في كل باقة</li>
+          <li>المطلوب بيتكتب ويتوافق عليه قبل ما نبدأ</li>
+          <li>أي حاجة برّه المكتوب بتتسعّر لوحدها</li>
+          <li>شهر دعم مجاني بعد التسليم</li>
+        </ul></div>
+        <div class="box glass reveal" style="--d:180ms"><h3>الصيانة الشهرية (اختياري)</h3><ul>
+          <li>موقع أو صفحة هبوط: ٨٠٠ جنيه في الشهر</li>
+          <li>متجر أو بوت أو أوتوميشن: ١,٥٠٠ جنيه في الشهر</li>
+          <li>سيستم: ٢,٥٠٠ جنيه في الشهر</li>
+          <li>بتشمل المتابعة والتعديلات الصغيرة وحل المشاكل</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <div class="final glass reveal" id="contact">
+      <h2>عندكم عميل محتاج حاجة من دول؟</h2>
+      <p>ابعتولنا تفاصيله، ونرد عليكم بعرض سعر مكتوب خلال يوم.</p>
+      <div class="ctas">
+        <a class="btn wa" id="wa" href="https://wa.me/201559683122">كلّم محمد على واتساب</a>
+        <a class="btn glass" href="../">صفحة الأفكار</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>© 2026 Two Tabs · الأسعار بالجنيه المصري</footer>
+
+<script>
+{
+const DATA=[
+ {k:'web',l:'مواقع',items:[
+  {t:'صفحة هبوط',en:'Landing page',p:3500,u:'مرة واحدة',time:'٣–٥ أيام',inc:['صفحة واحدة عربي بهوية البراند','فورم وزرار واتساب','Meta Pixel وتتبع الفورم','سريعة على الموبايل'],ex:'صفحة لعرض كامبين لعيادة أسنان: العرض، والصور، وزرار «احجز على واتساب».'},
+  {t:'موقع تعريفي',en:'Business website',p:8000,u:'لحد ٥ صفحات',time:'أسبوع إلى أسبوعين',inc:['الرئيسية، من نحن، الخدمات، الأعمال، تواصل','لغة واحدة','فورم تواصل وزرار واتساب','SEO أساسي'],ex:'موقع لشركة مقاولات فيه خدماتها ومشاريعها وطريقة التواصل.'},
+  {t:'موقع تعريفي بلغتين',en:'Bilingual website',p:12000,u:'لحد ٨ صفحات',time:'أسبوعين',inc:['عربي وإنجليزي','لحد ٨ صفحات','لوحة تحكم بسيطة لتعديل المحتوى','SEO أساسي'],ex:'موقع عيادة بفروعها، فيه الأطباء والخدمات وطلب الحجز.'},
+  {t:'متجر إلكتروني',en:'Shopify / EasyOrders store',p:10000,u:'لحد ٣٠ منتج',time:'أسبوع إلى أسبوعين',inc:['ثيم متظبط بهوية البراند','رفع لحد ٣٠ منتج','ربط الدفع والشحن','صفحات السياسات'],ex:'براند لبس عايز يبيع أونلاين على Shopify ويستقبل أوردرات COD.'},
+  {t:'متجر متقدم',en:'Advanced store',p:18000,u:'لحد ١٠٠ منتج',time:'٣ أسابيع',inc:['عربي وإنجليزي','أقسام وصفحات مخصصة','لحد ١٠٠ منتج','ربط واتساب لتأكيد الأوردرات (اختياري)'],ex:'متجر مكملات غذائية بأقسام كتير وعروض وصفحة لكل منتج.'},
+  {t:'موقع مخصص بحجز أو لوحة تحكم',en:'Custom web app',p:20000,from:true,u:'حسب المطلوب',time:'٣–٦ أسابيع',inc:['نظام حجز أو طلبات','لوحة تحكم للإدارة','حسابات وصلاحيات','بيتسعّر بعد ما نفهم المطلوب بالظبط'],ex:'موقع لمركز تدريب فيه حجز الكورسات ولوحة يشوف فيها الحجوزات والمدفوعات.'}
+ ]},
+ {k:'auto',l:'أوتوميشن',items:[
+  {t:'الفورم يروح لشيت + تنبيه',en:'Lead capture & alert',p:2500,u:'مرة واحدة',time:'٢–٣ أيام',inc:['أي فورم (موقع، Google Form، صفحة هبوط)','كل ليد بيتسجل في Google Sheet','تنبيه فوري بالإيميل أو تيليجرام','توزيع الليدز على السيلز بالدور (اختياري)'],ex:'محل أثاث: كل حد يسيب رقمه بيظهر في الشيت، والمالك بيجيله تنبيه في نفس اللحظة.'},
+  {t:'ربط Lead Ads بالشيت والسيلز',en:'Lead Ads → Sheet → Sales',p:8000,u:'مرة واحدة',time:'أسبوع',inc:['استقبال ليدز فيسبوك وإنستجرام لحظة بلحظة','تسجيل في الشيت وتوزيع على السيلز','رسالة ترحيب على واتساب الرسمي (اختياري)','متابعة أول أسبوع تشغيل'],ex:'مشروع عقاري: الليد اللي جه بالليل بيوصل للسيلز في ثانية ومعاه إجاباته.'},
+  {t:'بوت واتساب رسمي',en:'Official WhatsApp bot',p:7000,u:'مرة واحدة',time:'أسبوع',inc:['على WhatsApp Cloud API الرسمي','رد على الأسئلة المتكررة','قوايم وأزرار','تحويل لموظف لما يحتاج'],ex:'كوفي: العميل يبعت «منيو» يوصله المنيو وأزرار للطلب.'},
+  {t:'بوت حجز بتذكيرات',en:'Booking bot with reminders',p:12000,u:'مرة واحدة',time:'أسبوعين',inc:['كل اللي في البوت الرسمي','عرض المواعيد المتاحة والحجز','تسجيل الحجز في شيت أو كالندر','تذكير قبل الموعد'],ex:'صالون: العميلة تحجز من الواتساب، والصالون يشوف الحجز، والتذكير يوصل قبلها بساعة.'},
+  {t:'تأكيد أوردرات COD',en:'COD order confirmation',p:8000,u:'مرة واحدة',time:'أسبوع',inc:['ربط Shopify أو EasyOrders','رسالة تأكيد على واتساب الرسمي','الأوردر بيتحدث حسب رد العميل','قايمة بالأوردرات اللي متأكدتش'],ex:'متجر بيشحن المؤكد بس، والأوردرات اللي محدش أكدها بتتراجع قبل الشحن.'}
+ ]},
+ {k:'sys',l:'سيستمات',items:[
+  {t:'سيستم على Google Sheets',en:'Sheets-based system',p:6000,u:'مرة واحدة',time:'أسبوع',inc:['متابعة ليدز أو طلبات أو مواعيد','حالات وتقارير بسيطة','صلاحيات حسب الموظف','من غير سيرفر ولا اشتراك'],ex:'شركة صغيرة بتتابع طلبات العملاء وحالة كل طلب من شيت واحد منظم.'},
+  {t:'CRM أو لوحة تحكم ويب',en:'Custom CRM / dashboard',p:25000,from:true,u:'حسب المطلوب',time:'٤–٦ أسابيع',inc:['عملاء ومراحل بيع ومهام','تقارير وتصدير Excel','حسابات وصلاحيات','بيتسعّر بعد ما نفهم المطلوب بالظبط'],ex:'شركة عقارات بتتابع كل ليد من أول ما يجي لحد ما يشتري، وكل سيلز ليه حسابه.'},
+  {t:'سيستم كبير (مخزون، فواتير، فروع)',en:'ERP-scale system',p:60000,from:true,u:'حسب المطلوب',time:'من شهرين',inc:['بنبدأ بدراسة المطلوب','وفي حالات كتير بنرشّح نظام جاهز زي ERPNext ونظبطه','ده بيوفر وقت وفلوس على العميل','بيتسعّر بعد الدراسة'],ex:'سلسلة محلات عايزة مخزون وفواتير لكل فرع في مكان واحد.'}
+ ]}
+];
+const AR='٠١٢٣٤٥٦٧٨٩',ar=n=>n.toLocaleString('en-US').replace(/\d/g,d=>AR[d]).replace(/,/g,'٬');
+const tabs=document.getElementById('tabs'),panels=document.getElementById('panels');
+tabs.innerHTML=DATA.map((d,i)=>`<button role="tab" id="t-${d.k}" aria-controls="p-${d.k}" aria-selected="${!i}" tabindex="${i?-1:0}">${d.l}</button>`).join('');
+panels.innerHTML=DATA.map((d,i)=>`<div class="panel" role="tabpanel" id="p-${d.k}" aria-labelledby="t-${d.k}"${i?' hidden':''}><ul class="grid">${d.items.map((x,j)=>`<li><article class="card glass" style="--i:${j}">
+ <h3>${x.t}</h3><div class="en">${x.en}</div>
+ <div class="price">${x.from?'<small>يبدأ من</small>':''}<b data-p="${x.p}">${ar(x.p)}</b><small>جنيه · ${x.u}</small></div>
+ <span class="time">التسليم: ${x.time}</span>
+ <ul>${x.inc.map(s=>`<li><span>${s}</span></li>`).join('')}</ul>
+ <div class="ex"><p><span>مثال: </span>${x.ex}</p></div></article></li>`).join('')}</ul></div>`).join('');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function count(panel){if(reduce)return;panel.querySelectorAll('[data-p]').forEach(el=>{const to=+el.dataset.p,t0=performance.now(),D=900;
+ const step=t=>{const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);el.textContent=ar(Math.round(to*e/100)*100);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
+function select(btn){tabs.querySelectorAll('button').forEach(b=>{const on=b===btn;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;
+ const p=document.getElementById(b.getAttribute('aria-controls'));p.hidden=!on;if(on){p.querySelectorAll('.card').forEach(c=>{c.style.animation='none';c.offsetHeight;c.style.animation=''});count(p)}})}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)select(b)});
+tabs.addEventListener('keydown',e=>{const bs=[...tabs.querySelectorAll('button')],i=bs.indexOf(document.activeElement);if(i<0)return;
+ let n=null;if(e.key==='ArrowLeft')n=(i+1)%bs.length;if(e.key==='ArrowRight')n=(i-1+bs.length)%bs.length;if(n!==null){e.preventDefault();bs[n].focus();select(bs[n])}});
+count(panels.querySelector('.panel'));
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();document.getElementById(a.dataset.go).scrollIntoView({behavior:reduce?'auto':'smooth'})});
+document.getElementById('wa').href='https://wa.me/201559683122?text='+encodeURIComponent('أهلًا محمد، معاك Cresco، عندنا عميل ومحتاجين عرض سعر');
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
