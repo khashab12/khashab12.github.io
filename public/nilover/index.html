@@ -452,7 +452,7 @@ h3{font-weight:600;line-height:1.45}
 
     <div class="panel" id="pOnsite" role="tabpanel" aria-labelledby="tOnsite" hidden>
       <div class="onsite" id="onsite"></div>
-      <p class="branch-note">الدورات الحضورية متاحة في فرعين بمكة المكرمة: <b>الشوقية</b> (حي الملك فهد) و<b>الشرائع</b> (شارع صلاح الدين). اضغط "اسأل عن السعر" ونرسل لك المواعيد والأسعار على الواتساب.</p>
+      <p class="branch-note">الدورات الحضورية متاحة في فرعين بمكة المكرمة: <b>الشرقية</b> (حي الملك فهد) و<b>الشرائع</b> (شارع صلاح الدين). اضغط "اسأل عن السعر" ونرسل لك المواعيد والأسعار على الواتساب.</p>
     </div>
   </div>
 </section>
@@ -488,7 +488,7 @@ h3{font-weight:600;line-height:1.45}
         <div class="bar"><i id="tBar"></i></div>
       </div>
     </div>
-    <div class="chips"><span>فرع الشوقية — حي الملك فهد، خلف النوري</span><span>فرع الشرائع — شارع صلاح الدين</span></div>
+    <div class="chips"><span>فرع الشرقية — حي الملك فهد، خلف النوري</span><span>فرع الشرائع — شارع صلاح الدين</span></div>
   </div>
 </section>
 
@@ -595,7 +595,7 @@ form .btn{width:100%;min-height:58px;font-size:1.1rem}
       <div class="f"><label for="fp">رقم الجوال</label><input id="fp" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05XXXXXXXX" dir="ltr" style="text-align:right" required><span class="err" id="e-phone"></span></div>
       <div class="f full"><span class="lbl">طريقة الدراسة</span>
         <div class="seg">
-          <label><input type="radio" name="mode" value="حضوري - فرع الشوقية"><span>حضوري<br>الشوقية</span></label>
+          <label><input type="radio" name="mode" value="حضوري - فرع الشرقية"><span>حضوري<br>الشرقية</span></label>
           <label><input type="radio" name="mode" value="حضوري - فرع الشرائع"><span>حضوري<br>الشرائع</span></label>
           <label><input type="radio" name="mode" value="عن بعد" checked><span>عن بُعد</span></label>
         </div>
@@ -680,7 +680,7 @@ footer a:hover{color:var(--mint)}
     </div>
     <div>
       <h4>الفروع — مكة المكرمة</h4>
-      <p><b style="color:#fff">الشوقية:</b> حي الملك فهد، خلف النوري — <a href="tel:0125399998" dir="ltr">012 539 9998</a></p>
+      <p><b style="color:#fff">الشرقية:</b> حي الملك فهد، خلف النوري — <a href="tel:0125399998" dir="ltr">012 539 9998</a></p>
       <p style="margin-top:.5rem"><b style="color:#fff">الشرائع:</b> شارع صلاح الدين — <a href="tel:0125399991" dir="ltr">012 539 9991</a></p>
     </div>
     <div>
@@ -735,7 +735,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 document.getElementById('levels').innerHTML=LEVELS.map(([t,g,img,p,o])=>`<article class="lv"><div class="im"><img src="${U+img}" alt="${esc(t)} عن بعد" loading="lazy"></div><div class="bd"><small>${g}</small><h4>${t}</h4><div class="pr"><span><b>${fmt(p)}</b> ر.س<s>${fmt(o)}</s></span><a href="#book" class="mini-btn" data-course="${esc(t)} عن بعد" data-mode="عن بعد">احجز</a></div></div></article>`).join('');
 document.getElementById('langs').innerHTML=LANGS.map(([t,img])=>`<article class="lang"><div class="im"><img src="${U+img}" alt="اللغة ${t}" loading="lazy"></div><div class="bd"><h4>${t}</h4><div class="pr"><span><b>550</b> ر.س<s>950</s></span><a href="#book" class="mini-btn" data-course="اللغة ${esc(t)} عن بعد" data-mode="عن بعد">احجز</a></div></div></article>`).join('');
-document.getElementById('onsite').innerHTML=ONSITE.map(([t,d,ic])=>`<article class="os"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic}</svg></span><h4>${t}</h4><p>${d}</p><div class="row"><span>الشوقية · الشرائع</span><a href="#book" class="mini-btn" data-course="${esc(t)} (حضوري)" data-mode="حضوري - فرع الشوقية">اسأل عن السعر</a></div></article>`).join('');
+document.getElementById('onsite').innerHTML=ONSITE.map(([t,d,ic])=>`<article class="os"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic}</svg></span><h4>${t}</h4><p>${d}</p><div class="row"><span>الشرقية · الشرائع</span><a href="#book" class="mini-btn" data-course="${esc(t)} (حضوري)" data-mode="حضوري - فرع الشرقية">اسأل عن السعر</a></div></article>`).join('');
 const belt=document.getElementById('belt');
 belt.innerHTML=ACC.map(([img,alt,s])=>`<div class="logo"><img src="${U+img}" alt="${esc(alt)}" style="transform:scale(${s})"></div>`).join('');
 belt.innerHTML+=belt.innerHTML.replace(/<div class="logo">/g,'<div class="logo" aria-hidden="true">');
