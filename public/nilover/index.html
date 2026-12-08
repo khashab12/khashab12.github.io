@@ -4,17 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>معهد نيلوفر الرائد للغات | جوازك للعالم</title>
-<meta name="claude:search" content="Arabic RTL ad landing page for a Makkah language institute. A passport opens in the hero, real accreditation logos follow, course packages scroll sideways, a video of the institute building grows to full screen, and real Google reviews drift past. Visitors compare prices, read the FAQ and book through a form that opens WhatsApp. Navy and white with mint and a coral booking button.">
-<meta name="description" content="دورات إنجليزي معتمدة في مكة — حضوري وعن بُعد، حصص مباشرة مع معلمات ناطقات بالإنجليزية. احجز مقعدك.">
+<meta name="claude:search" content="Arabic RTL ad landing page for a Makkah language institute. A branded plane flies across and reveals the institute name, then a passport opens in the hero. Real accreditation logos scroll past, course packages slide sideways, the full course catalog sits in tabs, a video tour of the institute plays in a frame, and real Google reviews drift by. Visitors book through a form that opens WhatsApp. Navy and white with mint and a coral booking button.">
+<meta name="description" content="دورات إنجليزي ولغات معتمدة في مكة — حضوري وعن بُعد، حصص مباشرة مع معلمات ناطقات بالإنجليزية. احجز مقعدك.">
 <meta name="theme-color" content="#0B2440">
 <meta property="og:title" content="معهد نيلوفر الرائد للغات — جوازك للعالم يبدأ بالإنجليزي">
-<meta property="og:description" content="دورات إنجليزي معتمدة في مكة، حضوري وعن بُعد، بأسعار عرض توفّر لين 63%. احجز مقعدك.">
+<meta property="og:description" content="دورات إنجليزي ولغات معتمدة في مكة، حضوري وعن بُعد، بأسعار عرض توفّر لين 63%. احجز مقعدك.">
 <meta property="og:image" content="https://nilover.sa/wp-content/uploads/2026/03/%D8%B5%D9%88%D8%B1%D8%A9-%D9%85%D8%B5%D8%BA%D8%B1%D8%A9-2-1.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="https://nilover.sa/wp-content/uploads/2026/02/cropped-%D9%86%D9%8A%D9%84%D9%88%D9%81%D8%B1-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-2-2-270x270.png">
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/reem-kufi@5/arabic-700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/reem-kufi@5/latin-700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/el-messiri@5/arabic-500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/el-messiri@5/arabic-600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/el-messiri@5/arabic-700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/el-messiri@5/latin-700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/arabic-400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/arabic-600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/latin-400.css">
@@ -24,36 +26,39 @@
 
 <style>
 /*
-VOICE   : واثق وهادي — صور حقيقية، مساحات واسعة، حركة كبيرة في 4 لحظات بس
-IDEA    : جواز السفر في الهيرو، وبعده المعهد الحقيقي: مبناه، معلماته، طلابه
-PICTURE : جواز بيتفتح فيه صورة فصل حقيقية، ثم فيديو المبنى بيكبر لملء الشاشة
+VOICE   : راقي وواثق — صور حقيقية، مساحات واسعة، حركة سينمائية في لحظات محددة
+IDEA    : رحلة سفر — طيارة نيلوفر تفتح الصفحة، جواز السفر هو الهيرو، والدورات محطات
+PICTURE : طيارة بهوية المعهد تكتب اسمه، ثم جواز بيتفتح فيه صورة فصل حقيقية
 COLOUR  : أبيض + كحلي الهوية، نعناعي للتفاصيل، مرجاني لزر الحجز بس
-TYPE    : Reem Kufi للعناوين الكبيرة فقط + IBM Plex Sans Arabic لكل شيء غيرها
+TYPE    : El Messiri للعناوين (راقي وأنيق) + IBM Plex Sans Arabic للنص
 */
 :root{
   --navy:#0B2440; --navy2:#123257; --ink:#071A30;
   --teal:#23877F; --mint:#7ED6C8; --mint-soft:#EAF6F3;
   --coral:#E0623F; --bg:#fff; --bg2:#F4F7F7; --line:#E1E8E7; --muted:#5E6E7D;
-  --kufi:"Reem Kufi","IBM Plex Sans Arabic",system-ui,sans-serif;
+  --disp:"El Messiri","IBM Plex Sans Arabic",system-ui,sans-serif;
   --body:"IBM Plex Sans Arabic",system-ui,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,monospace;
 }
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+html{scroll-padding-top:84px;overflow-x:clip}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
 body{font:17px/1.8 var(--body);color:var(--navy);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
 img,video{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-h1,h2{font-family:var(--kufi);font-weight:700;line-height:1.15;text-wrap:balance}
-h3{font-weight:600;line-height:1.4}
+h1,h2{font-family:var(--disp);font-weight:700;line-height:1.2;text-wrap:balance}
+h3{font-weight:600;line-height:1.45}
 .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
 .sec{padding-block:clamp(4.5rem,10vw,8rem)}
-.head{max-width:38rem;margin-bottom:clamp(2.2rem,5vw,3.5rem)}
+.head{max-width:40rem;margin-bottom:clamp(2.2rem,5vw,3.5rem)}
 .head.c{text-align:center;margin-inline:auto}
 .head .k{font-size:.95rem;font-weight:600;color:var(--teal)}
-.head h2{font-size:clamp(2rem,4.2vw,3.2rem);margin:.4rem 0 .9rem}
+.head h2{font-size:clamp(2.1rem,4.4vw,3.4rem);margin:.4rem 0 .9rem}
 .head p{color:var(--muted);font-size:1.08rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:0 1.8rem;border-radius:12px;font-weight:600;font-size:1.05rem;white-space:nowrap;transition:background .2s,color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:0 1.8rem;border-radius:12px;font-weight:600;font-size:1.05rem;white-space:nowrap;transition:background .2s,color .2s,transform .2s}
 .btn svg{width:20px;height:20px;flex:none}
 .btn-book{background:var(--coral);color:#fff}
 .btn-book:hover{background:#C9522F}
@@ -62,7 +67,57 @@ h3{font-weight:600;line-height:1.4}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body>
+<body class="locked">
+
+<!-- ====================== 0) المقدمة — طيارة نيلوفر ====================== -->
+<style>
+.intro{position:fixed;inset:0;z-index:100;background:linear-gradient(180deg,#0B2440 0%,#143E66 70%,#1C5A7E 100%);overflow:hidden;display:grid;place-items:center}
+.cloud{position:absolute;border-radius:50%;background:rgba(255,255,255,.07);filter:blur(18px)}
+.c1{width:420px;height:120px;top:18%;right:8%}.c2{width:520px;height:150px;bottom:16%;left:4%}.c3{width:300px;height:90px;top:58%;right:40%}
+.i-name{position:relative;text-align:center;color:#fff;padding-inline:20px}
+.i-name span{display:block;font-size:clamp(.95rem,2vw,1.15rem);color:var(--mint);margin-bottom:.4rem;opacity:0}
+.i-name b{display:block;font-family:var(--disp);font-weight:700;font-size:clamp(2.2rem,7vw,5.6rem);line-height:1.15;clip-path:inset(0 0 0 100%)}
+.i-name small{display:block;font-family:var(--mono);letter-spacing:.35em;font-size:clamp(.62rem,1.4vw,.8rem);color:#9FC4D6;margin-top:1rem;opacity:0}
+.stage{position:relative;width:100%;--pw:clamp(190px,30vw,420px)}
+.trail{position:absolute;bottom:calc(100% + 14px + var(--pw)*.17);right:0;width:100%;height:2px;background:linear-gradient(to left,transparent,rgba(255,255,255,.6) 25%,rgba(126,214,200,.3));transform-origin:right;transform:scaleX(0)}
+.plane{position:absolute;bottom:calc(100% + 14px);left:0;width:var(--pw);height:auto;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35));will-change:transform}
+.skip{position:absolute;bottom:24px;left:24px;color:#C9DCE8;font-size:.9rem;min-height:44px;padding:0 1rem;border:1px solid rgba(255,255,255,.25);border-radius:999px}
+.skip:hover{background:rgba(255,255,255,.08)}
+</style>
+<div class="intro" id="intro" aria-hidden="true">
+  <i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i>
+  <div class="stage" id="stage">
+  <div class="trail" id="trail"></div>
+  <div class="i-name"><span id="iHi">أهلاً بك على متن</span><b id="iName">معهد نيلوفر الرائد للغات</b><small id="iSub">NILOVER ALRAYED CENTER · MAKKAH</small></div>
+  <svg class="plane" id="plane" viewBox="0 0 580 190" role="img" aria-label="طيارة نيلوفر">
+    <!-- tail fin -->
+    <path d="M462 80 L512 10 Q516 4 523 4 H556 Q562 4 560 10 L540 80Z" fill="#23877F"/>
+    <path d="M512 10 Q516 4 523 4 H556 Q562 4 560 10 L556 22 H506Z" fill="#7ED6C8"/>
+    <circle cx="530" cy="46" r="21" fill="#fff"/>
+    <image href="https://nilover.sa/wp-content/uploads/2026/02/cropped-%D9%86%D9%8A%D9%84%D9%88%D9%81%D8%B1-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-2-2.png" x="511" y="27" width="38" height="38"/>
+    <!-- far wing -->
+    <path d="M250 84 L330 84 L276 44 L250 44Z" fill="#B9C9D6"/>
+    <!-- fuselage -->
+    <path d="M70 78 H470 C498 78 522 70 545 58 L566 58 C570 58 571 62 569 66 L552 106 C547 117 536 124 516 124 H70 C40 124 20 113 20 101 C20 89 40 78 70 78Z" fill="#F7FBFC"/>
+    <path d="M20 101 C20 113 40 124 70 124 H516 C536 124 547 117 552 106 L556 98 H22Z" fill="#DCE6EC"/>
+    <rect x="66" y="104" width="470" height="5" fill="#E0623F"/>
+    <path d="M36 90 C42 84 52 82 62 82 L66 93 H36Z" fill="#0B2440"/>
+    <g fill="#0B2440" opacity=".85">
+      <circle cx="92" cy="93" r="3.6"/><circle cx="112" cy="93" r="3.6"/><circle cx="132" cy="93" r="3.6"/><circle cx="152" cy="93" r="3.6"/><circle cx="172" cy="93" r="3.6"/><circle cx="192" cy="93" r="3.6"/><circle cx="212" cy="93" r="3.6"/><circle cx="232" cy="93" r="3.6"/>
+      <circle cx="352" cy="93" r="3.6"/><circle cx="372" cy="93" r="3.6"/><circle cx="392" cy="93" r="3.6"/><circle cx="412" cy="93" r="3.6"/><circle cx="432" cy="93" r="3.6"/>
+    </g>
+    <text x="300" y="98" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="500" font-size="12" letter-spacing="4" fill="#23877F">NILOVER</text>
+    <!-- stabilizer -->
+    <path d="M478 96 H538 L566 114 Q568 118 563 118 H506Z" fill="#23877F"/>
+    <!-- near wing + engine -->
+    <path d="M226 112 H334 L262 176 Q258 180 252 180 H220 Q214 180 216 174Z" fill="#E7EEF2"/>
+    <path d="M226 112 H334 L326 120 H226Z" fill="#C7D5DE"/>
+    <rect x="236" y="122" width="66" height="22" rx="11" fill="#0B2440"/>
+    <rect x="236" y="122" width="14" height="22" rx="7" fill="#7ED6C8"/>
+  </svg>
+  </div>
+  <button class="skip" id="skip" type="button">تخطي</button>
+</div>
 
 <!-- ====================== HEADER ====================== -->
 <style>
@@ -72,12 +127,12 @@ h3{font-weight:600;line-height:1.4}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
 .brand{display:flex;align-items:center;gap:.7rem}
 .brand img{width:52px;height:52px;object-fit:contain}
-.brand b{font-family:var(--kufi);font-size:1.1rem;line-height:1.15;display:block}
+.brand b{font-family:var(--disp);font-size:1.15rem;line-height:1.15;display:block}
 .brand small{font-size:.78rem;color:var(--muted)}
 .nav .btn{min-height:44px;padding:0 1.2rem;font-size:.95rem}
-@media(max-width:600px){.brand b{font-size:.98rem}.brand img{width:44px;height:44px}.brand small{display:none}}
+@media(max-width:600px){.brand b{font-size:1rem}.brand img{width:44px;height:44px}.brand small{display:none}}
 </style>
-<div class="topbar">أسعار العرض الحالية على باقات الإنجليزي — <b>توفير حتى 63%</b></div>
+<div class="topbar">أسعار العرض الحالية على الدورات — <b>توفير حتى 63%</b></div>
 <header class="nav">
   <div class="wrap">
     <a href="#top" class="brand" aria-label="معهد نيلوفر الرائد للغات">
@@ -96,7 +151,7 @@ h3{font-weight:600;line-height:1.4}
 .hero::before{content:"";position:absolute;inset:0;opacity:.55;background-image:repeating-radial-gradient(circle at 12% 120%,transparent 0 13px,rgba(126,214,200,.07) 13px 14px)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1fr minmax(0,1.05fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding-block:clamp(3rem,7vw,6rem)}
 .hero .k{color:var(--mint);font-weight:600;font-size:.95rem}
-.hero h1{font-size:clamp(2.6rem,5.8vw,4.7rem);line-height:1.08;margin:.8rem 0 0}
+.hero h1{font-size:clamp(2.7rem,6vw,4.9rem);line-height:1.12;margin:.8rem 0 0}
 .hero h1 span{color:var(--mint)}
 .hero .lead{font-size:clamp(1.05rem,1.6vw,1.2rem);color:#BFD3E0;margin:1.4rem 0 2.2rem;max-width:31rem}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem}
@@ -104,14 +159,13 @@ h3{font-weight:600;line-height:1.4}
 .stars{color:#F5B83D;letter-spacing:2px;font-size:1.05rem}
 .passport{perspective:1800px;width:min(100%,560px);margin-inline:auto}
 .pp-book{position:relative;transform-style:preserve-3d}
-.pp-page{background:#F7FBFA;color:var(--navy);border-radius:10px;padding:1.4rem 1.4rem 1rem;position:relative;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);
-  background-image:repeating-radial-gradient(circle at 100% 0,transparent 0 7px,rgba(35,135,127,.07) 7px 8px)}
+.pp-page{background:#F7FBFA;color:var(--navy);border-radius:10px;padding:1.4rem 1.4rem 1rem;position:relative;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);background-image:repeating-radial-gradient(circle at 100% 0,transparent 0 7px,rgba(35,135,127,.07) 7px 8px)}
 .pp-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #D5E3E0;padding-bottom:.6rem;margin-bottom:1rem;gap:1rem}
-.pp-head b{font-family:var(--kufi);font-size:1.05rem}
+.pp-head b{font-family:var(--disp);font-size:1.1rem}
 .pp-head small{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;color:var(--muted)}
 .pp-body{display:grid;grid-template-columns:44% 1fr;gap:1.1rem}
 .pp-photo{aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#DCE8E6}
-.pp-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.95)}
+.pp-photo img{width:100%;height:100%;object-fit:cover}
 .pp-fields{display:grid;gap:.5rem;align-content:start}
 .pp-fields div{border-bottom:1px dotted #C5D8D4;padding-bottom:.3rem}
 .pp-fields dt{font-size:.72rem;color:var(--muted);display:flex;justify-content:space-between;gap:.5rem}
@@ -121,7 +175,7 @@ h3{font-weight:600;line-height:1.4}
 .pp-stamp{position:absolute;bottom:9%;right:31%;width:30%;pointer-events:none;mix-blend-mode:multiply}
 .pp-cover{position:absolute;inset:0;border-radius:10px;background:var(--navy2);transform-origin:right center;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-content:center;justify-items:center;gap:.9rem;text-align:center;box-shadow:inset 0 0 0 1px rgba(126,214,200,.25),inset -14px 0 24px -12px rgba(0,0,0,.6)}
 .pp-cover img{width:120px;height:120px;object-fit:contain;filter:brightness(0) invert(.85) sepia(.4) hue-rotate(110deg)}
-.pp-cover b{font-family:var(--kufi);font-size:1.5rem;color:var(--mint)}
+.pp-cover b{font-family:var(--disp);font-size:1.6rem;color:var(--mint)}
 .pp-cover small{font-family:var(--mono);letter-spacing:.3em;font-size:.7rem;color:var(--mint);opacity:.8}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.passport{max-width:460px}}
 @media(max-width:600px){.pp-page{padding:1rem .9rem .8rem}.pp-fields dd{font-size:.88rem}.pp-body{gap:.8rem}.hero .ctas .btn{flex:1}}
@@ -131,15 +185,14 @@ h3{font-weight:600;line-height:1.4}
     <div class="hero-copy">
       <p class="k">دورات معتمدة من المؤسسة العامة للتدريب التقني والمهني</p>
       <h1>جوازك للعالم<br><span>يبدأ بالإنجليزي</span></h1>
-      <p class="lead">حصص مباشرة كل يوم مع معلمات ناطقات بالإنجليزية، حضوري في مكة أو عن بُعد من بيتك. تبدأ من مستواك الحقيقي، وتطلع بشهادة معتمدة.</p>
+      <p class="lead">حصص مباشرة كل يوم مع معلمات ناطقات بالإنجليزية، حضوري في مكة أو عن بُعد من بيتك. تبدأ من مستواك الحقيقي، وتطلع بشهادة معتمدة محلياً ودولياً.</p>
       <div class="ctas">
         <a href="#book" class="btn btn-book" data-cta="hero">احجز مقعدك
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
-        <a href="#packages" class="btn btn-line" data-cta="hero_prices">شوف الباقات</a>
+        <a href="#packages" class="btn btn-line" data-cta="hero_prices">شوف الدورات</a>
       </div>
       <p class="rating"><span class="stars" aria-label="5 من 5">★★★★★</span><span>تقييمات طلابنا على جوجل</span></p>
     </div>
-
     <div class="passport">
       <div class="pp-book" id="ppBook">
         <div class="pp-page">
@@ -159,75 +212,118 @@ h3{font-weight:600;line-height:1.4}
         </div>
         <div class="pp-cover" id="ppCover" aria-hidden="true">
           <img src="https://nilover.sa/wp-content/uploads/2026/02/cropped-%D9%86%D9%8A%D9%84%D9%88%D9%81%D8%B1-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-2-2.png" alt="">
-          <b>جواز اللغة</b>
-          <small>NILOVER</small>
+          <b>جواز اللغة</b><small>NILOVER</small>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ====================== 2) الاعتمادات والشركاء ====================== -->
+<!-- ====================== 2) الاعتمادات ====================== -->
 <style>
-.trust{border-bottom:1px solid var(--line)}
-.trust .wrap{display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center;padding-block:1.8rem}
-.trust p{font-weight:600;color:var(--muted);font-size:.95rem;white-space:nowrap}
-.logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem}
-.logos img{height:84px;width:auto;object-fit:contain;mix-blend-mode:multiply}
-.logos .tvtc{font-weight:600;font-size:1rem;line-height:1.35;border-inline-start:3px solid var(--teal);padding-inline-start:.8rem;max-width:20ch}
-@media(max-width:800px){.trust .wrap{grid-template-columns:1fr;text-align:center;gap:1rem}.logos{justify-content:center}.logos img{height:64px}}
+.acc{padding-block:clamp(3.5rem,7vw,5.5rem);border-bottom:1px solid var(--line);overflow:hidden}
+.acc .head{margin-bottom:2.4rem}
+.belt{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.belt-track{display:flex;gap:1.2rem;width:max-content;padding-block:.6rem}
+.logo{width:clamp(180px,20vw,240px);aspect-ratio:16/10;background:#fff;border:1px solid var(--line);border-radius:16px;display:grid;place-items:center;overflow:hidden;flex:none;transition:box-shadow .3s,border-color .3s}
+.logo:hover{box-shadow:0 18px 40px -24px rgba(11,36,64,.45);border-color:var(--mint)}
+.logo img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
 </style>
-<section class="trust" aria-label="الاعتمادات والشركاء">
+<section class="acc" id="acc">
+  <div class="wrap head c">
+    <span class="k">الاعتمادات والشراكات</span>
+    <h2>شهادتك معترف فيها، هنا وبرا</h2>
+    <p>نفخر بشراكتنا مع كبرى المؤسسات المحلية والدولية لتزويد طلابنا بأفضل الفرص المهنية والتدريبية.</p>
+  </div>
+  <div class="belt"><div class="belt-track" id="belt"></div></div>
+</section>
+
+<!-- ====================== 3) ليش تختار نيلوفر ====================== -->
+<style>
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,5.5rem);align-items:start}
+.why-media{position:sticky;top:110px}
+.why-media figure{border-radius:24px;overflow:hidden;aspect-ratio:1218/936;background:var(--bg2)}
+.why-media img{width:100%;height:100%;object-fit:cover}
+.why-badge{position:absolute;bottom:-22px;inset-inline-start:24px;background:var(--navy);color:#fff;border-radius:16px;padding:1rem 1.3rem;display:flex;gap:.9rem;align-items:center;box-shadow:0 20px 40px -20px rgba(11,36,64,.6)}
+.why-badge b{font-family:var(--disp);font-size:1.7rem;color:var(--mint);line-height:1}
+.why-badge span{font-size:.9rem;line-height:1.4}
+.reasons{list-style:none;position:relative;display:grid;gap:2.2rem;padding-inline-start:0}
+.rail{position:absolute;top:8px;bottom:8px;right:27px;width:2px;background:var(--line)}
+.rail i{position:absolute;inset:0;background:var(--teal);transform-origin:top;transform:scaleY(0)}
+.reason{display:grid;grid-template-columns:56px 1fr;gap:1.2rem;position:relative}
+.reason .ic{width:56px;height:56px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;color:var(--teal);position:relative;z-index:1;transition:border-color .4s,background .4s,color .4s}
+.reason.on .ic{border-color:var(--teal);background:var(--teal);color:#fff}
+.reason .ic svg{width:26px;height:26px}
+.reason h3{font-family:var(--disp);font-weight:700;font-size:1.35rem;margin-top:.5rem}
+.reason p{color:var(--muted);margin-top:.3rem}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:clamp(3.5rem,7vw,5rem);border-top:1px solid var(--line);padding-top:2rem}
+.facts b{display:block;font-family:var(--disp);font-size:1.7rem;line-height:1.2}
+.facts span{color:var(--muted);font-size:.95rem}
+@media(max-width:900px){.why .wrap{grid-template-columns:1fr}.why-media{position:relative;top:0}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 1rem}}
+</style>
+<section class="sec why" id="why">
   <div class="wrap">
-    <p>اعتمادات وشراكات</p>
-    <div class="logos">
-      <span class="tvtc">المؤسسة العامة للتدريب التقني والمهني</span>
-      <img src="https://nilover.sa/wp-content/uploads/2026/10/nilovercollab2.jpg" alt="Cambridge English">
-      <img src="https://nilover.sa/wp-content/uploads/2026/10/nilovercollab.jpg" alt="وزارة التعليم">
-      <img src="https://nilover.sa/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-26-at-4.56.png" alt="Global British Center">
+    <div class="why-media">
+      <figure><img src="https://nilover.sa/wp-content/uploads/2026/03/%D8%B5%D9%88%D8%B1%D8%A9-%D9%85%D8%B5%D8%BA%D8%B1%D8%A9-2-1.png" alt="طالب يستلم شهادته المعتمدة من معهد نيلوفر" loading="lazy"></figure>
+      <div class="why-badge"><b>5.0</b><span>تقييم طلابنا<br>على جوجل</span></div>
     </div>
+    <div>
+      <div class="head" style="margin-bottom:2.6rem">
+        <span class="k">رحلة التعلم معنا</span>
+        <h2>ليش تختار معهد نيلوفر الرائد للغات؟</h2>
+      </div>
+      <ol class="reasons" id="reasons">
+        <span class="rail" aria-hidden="true"><i id="railFill"></i></span>
+        <li class="reason"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span><div><h3>اختبار تحديد مستوى مؤكد</h3><p>اختبار معياري دقيق يحدد مستواك الحقيقي، ويضمن تقدمك بدون تكرار أو فجوات.</p></div></li>
+        <li class="reason"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.9L7 22l5-3 5 3-1.5-8.1"/></svg></span><div><h3>اعتمادات للشهادة محلياً ودولياً</h3><p>برامج معتمدة تمنحك شهادات موثوقة تعزز فرصك الأكاديمية والمهنية داخل المملكة وخارجها.</p></div></li>
+        <li class="reason"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div><h3>معلمون مؤهلون وذوو خبرة</h3><p>كادر مؤهل أكاديمياً بخبرة عملية وأساليب تعليم حديثة، بلهجة أمريكية وبريطانية.</p></div></li>
+        <li class="reason"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><h3>إدارة متميزة ومساعدة للطلاب</h3><p>بيئة إدارية منظمة ومتابعة دائمة لضمان تجربة تعليمية ناجحة من أول يوم.</p></div></li>
+        <li class="reason"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><h3>مناهج متطورة نتميّز بها</h3><p>مناهج حديثة تركز على التطبيق العملي وتنمية المهارات الفعلية، مع تحديث مستمر يواكب سوق العمل والمعايير العالمية.</p></div></li>
+      </ol>
+    </div>
+  </div>
+  <div class="wrap facts">
+    <div><b>4 أسابيع</b><span>مدة كل مستوى</span></div>
+    <div><b>ساعة ونص</b><span>يومياً من الأحد للخميس</span></div>
+    <div><b>مباشرة</b><span>كل الحصص لايف، مو مسجّلة</span></div>
+    <div><b>يومين لأسبوع</b><span>وتصدر شهادتك المعتمدة</span></div>
   </div>
 </section>
 
-<!-- ====================== 3) الباقات — تمرير أفقي ====================== -->
+<!-- ====================== 4) الباقات — تمرير أفقي ====================== -->
 <style>
 .packs{background:var(--bg2);overflow:hidden}
 .packs .sec{padding-bottom:0}
 .track-wrap{padding-bottom:clamp(4.5rem,10vw,7rem)}
 .track-wrap .tabby{margin-top:1.6rem}
 .track{display:flex;gap:1.5rem;padding-inline:max(20px,(100vw - 1180px)/2);width:max-content}
-.pack{width:min(860px,78vw);background:#fff;border-radius:20px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);overflow:hidden;border:1px solid var(--line)}
+.pack{width:min(860px,78vw);background:#fff;border-radius:22px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);overflow:hidden;border:1px solid var(--line)}
 .pack .pic{background:#7ED6C8}
 .pack .pic img{width:100%;height:100%;object-fit:cover;object-position:top}
-@media(min-width:901px){.pack{height:min(66vh,540px)}}
 .pack .txt{padding:clamp(1.6rem,3vw,2.6rem);display:flex;flex-direction:column;gap:1rem}
 .pack .lvl{font-size:.9rem;font-weight:600;color:var(--teal)}
-.pack h3{font-family:var(--kufi);font-weight:700;font-size:clamp(1.8rem,3vw,2.4rem);line-height:1.1}
+.pack h3{font-family:var(--disp);font-weight:700;font-size:clamp(1.9rem,3vw,2.5rem);line-height:1.15}
 .pack p{color:var(--muted)}
 .pack ul{list-style:none;display:grid;gap:.45rem;font-size:.98rem}
 .pack li{display:flex;gap:.6rem;align-items:baseline}
 .pack li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint);flex:none;transform:translateY(-2px)}
 .pack .buy{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.2rem}
-.price{font-family:var(--kufi);font-weight:700;font-size:2.6rem;line-height:1}
+.price{font-family:var(--disp);font-weight:700;font-size:2.7rem;line-height:1}
 .price small{font-family:var(--body);font-size:.95rem;font-weight:600;margin-inline-start:.3rem}
 .was{font-size:.92rem;color:var(--muted);margin-top:.4rem}
 .was s{text-decoration-color:var(--coral);text-decoration-thickness:2px}
 .was b{color:var(--coral);font-weight:600}
-.tabby{display:flex;align-items:center;gap:.5rem;font-size:.88rem;color:var(--muted);margin-top:.2rem}
-.tabby img{height:20px;width:auto}
+.tabby{display:flex;align-items:center;gap:.5rem;font-size:.9rem;color:var(--muted)}
+.tabby img{height:22px;width:auto}
 .progress{height:3px;background:var(--line);margin:0 auto 2rem;width:min(1180px,100% - 40px);border-radius:3px;overflow:hidden}
 .progress i{display:block;height:100%;background:var(--teal);transform-origin:right;transform:scaleX(0)}
-@media(max-width:900px){
-  .track{flex-direction:column;width:auto;padding-inline:20px}
-  .pack{width:100%;grid-template-columns:1fr}
-  .pack .pic{aspect-ratio:4/3}
-  .progress{display:none}
-}
+@media(min-width:901px){.pack{height:min(66vh,540px)}}
+@media(max-width:900px){.track{flex-direction:column;width:auto;padding-inline:20px}.pack{width:100%;grid-template-columns:1fr}.pack .pic{aspect-ratio:4/3}.progress{display:none}}
 </style>
 <section class="packs" id="packages">
   <div class="sec">
     <div class="wrap head">
-      <span class="k">الباقات</span>
+      <span class="k">باقات الإنجليزي عن بُعد</span>
       <h2>اختر محطتك، وكمّل لين توصل</h2>
       <p>كل باقة تجمع كم مستوى بسعر واحد أقل بكثير من سعرها الأصلي. كل مستوى شهر، وكل مستوى بشهادة معتمدة.</p>
     </div>
@@ -242,10 +338,7 @@ h3{font-weight:600;line-height:1.4}
           <h3>باقة المبتدئ</h3>
           <p>لو تبدأ من الصفر أو تحس أساسك ضعيف. تبني القواعد والكلمات وتبدأ تتكلم جمل كاملة بثقة.</p>
           <ul><li>4 مستويات — 4 أشهر</li><li>حصص مباشرة يومياً من الأحد للخميس</li><li>شهادة معتمدة لكل مستوى</li></ul>
-          <div class="buy">
-            <div><div class="price">1,770<small>ر.س</small></div><div class="was">بدل <s>4,800</s> · <b>توفّر 3,030 ر.س</b></div></div>
-            <a href="#book" class="btn btn-book" data-course="باقة المبتدئ (التأسيس + 1–3)">احجز الباقة</a>
-          </div>
+          <div class="buy"><div><div class="price">1,770<small>ر.س</small></div><div class="was">بدل <s>4,800</s> · <b>توفّر 3,030 ر.س</b></div></div><a href="#book" class="btn btn-book" data-course="باقة المبتدئ عن بعد (التأسيس + 1–3)" data-mode="عن بعد">احجز الباقة</a></div>
         </div>
       </article>
       <article class="pack">
@@ -253,12 +346,9 @@ h3{font-weight:600;line-height:1.4}
         <div class="txt">
           <span class="lvl">المستويات 4 إلى 6</span>
           <h3>باقة المتوسط</h3>
-          <p>تفهم الإنجليزي بس تتردد لما تتكلم؟ هنا تنتقل من الفهم للكلام — محادثة، استماع، وطلاقة في المواقف اليومية.</p>
+          <p>تفهم الإنجليزي بس تتردد لما تتكلم؟ هنا تنتقل من الفهم للكلام: محادثة، استماع، وطلاقة في المواقف اليومية.</p>
           <ul><li>3 مستويات — 3 أشهر</li><li>تركيز على المحادثة والطلاقة</li><li>شهادة معتمدة لكل مستوى</li></ul>
-          <div class="buy">
-            <div><div class="price">1,950<small>ر.س</small></div><div class="was">بدل <s>3,900</s> · <b>خصم 50%</b></div></div>
-            <a href="#book" class="btn btn-book" data-course="باقة المتوسط (4–6)">احجز الباقة</a>
-          </div>
+          <div class="buy"><div><div class="price">1,950<small>ر.س</small></div><div class="was">بدل <s>3,900</s> · <b>خصم 50%</b></div></div><a href="#book" class="btn btn-book" data-course="باقة المتوسط عن بعد (4–6)" data-mode="عن بعد">احجز الباقة</a></div>
         </div>
       </article>
       <article class="pack">
@@ -268,76 +358,145 @@ h3{font-weight:600;line-height:1.4}
           <h3>باقة المتقدم</h3>
           <p>للي يبي إنجليزي يفتح له أبواب الدراسة والوظيفة: كتابة، نقاش، ولغة احترافية بمستوى عالي.</p>
           <ul><li>4 مستويات — 4 أشهر</li><li>لغة أكاديمية ومهنية</li><li>شهادة معتمدة لكل مستوى</li></ul>
-          <div class="buy">
-            <div><div class="price">2,100<small>ر.س</small></div><div class="was">بدل <s>5,600</s> · <b>توفّر 3,500 ر.س</b></div></div>
-            <a href="#book" class="btn btn-book" data-course="باقة المتقدم (7–10)">احجز الباقة</a>
-          </div>
+          <div class="buy"><div><div class="price">2,100<small>ر.س</small></div><div class="was">بدل <s>5,600</s> · <b>توفّر 3,500 ر.س</b></div></div><a href="#book" class="btn btn-book" data-course="باقة المتقدم عن بعد (7–10)" data-mode="عن بعد">احجز الباقة</a></div>
         </div>
       </article>
     </div>
-    <p class="wrap tabby" style="margin-top:1.6rem"><img src="https://nilover.sa/wp-content/uploads/2026/02/tabby-uae-tabby-payments-investment-seeklogo.png" alt="tabby">تقدر تقسّط المبلغ عن طريق تابي</p>
+    <p class="wrap tabby"><img src="https://nilover.sa/wp-content/uploads/2026/02/tabby-uae-tabby-payments-investment-seeklogo.png" alt="tabby">تقدر تقسّط المبلغ عن طريق تابي</p>
   </div>
 </section>
 
-<!-- ====================== 4) كيف تمشي الدورة + الشهادة ====================== -->
+<!-- ====================== 5) كل الدورات ====================== -->
 <style>
-.how .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5.5rem);align-items:center}
-.how figure{border-radius:20px;overflow:hidden;aspect-ratio:1218/936;background:var(--bg2)}
-.how figure img{width:100%;height:100%;object-fit:cover}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem 2rem;margin-top:.5rem}
-.facts b{display:block;font-family:var(--kufi);font-size:1.6rem;line-height:1.2;color:var(--navy)}
-.facts span{color:var(--muted);font-size:.98rem}
-@media(max-width:900px){.how .wrap{grid-template-columns:1fr}}
+.tabs{display:inline-flex;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:5px;gap:4px;margin-bottom:2.6rem;position:relative}
+.tab{min-height:48px;padding:0 1.6rem;border-radius:999px;font-weight:600;font-size:1rem;color:var(--muted);position:relative;z-index:1;transition:color .3s}
+.tab[aria-selected=true]{color:#fff}
+.tab-pill{position:absolute;top:5px;bottom:5px;border-radius:999px;background:var(--navy);transition:all .45s cubic-bezier(.7,0,.2,1)}
+.panel[hidden]{display:none}
+.sub{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin:0 0 1.2rem}
+.sub h3{font-family:var(--disp);font-weight:700;font-size:1.6rem}
+.sub p{color:var(--muted);font-size:.95rem}
+.arrows{display:flex;gap:.5rem}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center}
+.arrows button:hover{border-color:var(--navy)}
+.arrows svg{width:20px;height:20px}
+.levels{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem;scrollbar-width:thin;margin-bottom:3.2rem}
+.lv{flex:0 0 clamp(210px,24vw,250px);scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.lv .im{aspect-ratio:1;background:#7ED6C8;overflow:hidden}
+.lv .im img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.lv:hover .im img{transform:scale(1.05)}
+.lv .bd{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.25rem;flex:1}
+.lv small{color:var(--teal);font-weight:600;font-size:.82rem}
+.lv h4{font-weight:600;font-size:1.08rem}
+.lv .pr{margin-top:auto;padding-top:.6rem;display:flex;align-items:center;justify-content:space-between}
+.lv .pr b{font-family:var(--disp);font-size:1.6rem}
+.lv .pr s{color:var(--muted);font-size:.82rem;text-decoration-color:var(--coral);margin-inline-start:.4rem}
+.mini-btn{min-height:44px;display:inline-flex;align-items:center;padding:0 1rem;border-radius:10px;border:1.5px solid var(--navy);font-weight:600;font-size:.9rem;white-space:nowrap}
+.mini-btn:hover{background:var(--navy);color:#fff}
+.langs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;margin-bottom:3.2rem}
+.lang{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.lang .im{aspect-ratio:1;overflow:hidden;background:#7ED6C8}
+.lang .im img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.lang:hover .im img{transform:scale(1.05)}
+.lang .bd{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem}
+.lang h4{font-weight:600}
+.lang .pr{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.lang .pr b{font-family:var(--disp);font-size:1.45rem}
+.lang .pr s{color:var(--muted);font-size:.8rem;text-decoration-color:var(--coral);margin-inline-start:.3rem}
+.special{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.sp{display:grid;grid-template-columns:150px 1fr;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.sp .im{background:#7ED6C8}.sp .im img{width:100%;height:100%;object-fit:cover}
+.sp .bd{padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.4rem}
+.sp h4{font-family:var(--disp);font-weight:700;font-size:1.4rem}
+.sp p{color:var(--muted);font-size:.95rem}
+.sp .pr{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.sp .pr b{font-family:var(--disp);font-size:1.7rem}
+.sp .pr s{color:var(--muted);font-size:.85rem;text-decoration-color:var(--coral);margin-inline-start:.4rem}
+.onsite{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.os{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.4rem;display:flex;flex-direction:column;gap:.5rem}
+.os .ic{width:48px;height:48px;border-radius:14px;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center}
+.os .ic svg{width:24px;height:24px}
+.os h4{font-family:var(--disp);font-weight:700;font-size:1.3rem;margin-top:.3rem}
+.os p{color:var(--muted);font-size:.94rem}
+.os .row{margin-top:auto;padding-top:.6rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.os .row span{font-size:.85rem;color:var(--teal);font-weight:600}
+.branch-note{margin-top:1.6rem;background:var(--mint-soft);border-radius:14px;padding:1rem 1.3rem;color:var(--navy);font-size:.95rem}
+@media(max-width:1000px){.langs{grid-template-columns:repeat(3,minmax(0,1fr))}.special,.onsite{grid-template-columns:1fr}}
+@media(max-width:600px){.langs{grid-template-columns:repeat(2,minmax(0,1fr))}.sp{grid-template-columns:110px 1fr}.arrows{display:none}.lv{flex-basis:72%}.tab{padding:0 1.1rem}}
 </style>
-<section class="sec how">
+<section class="sec" id="catalog">
   <div class="wrap">
-    <div>
-      <div class="head" style="margin-bottom:2rem">
-        <span class="k">كيف تمشي الدورة</span>
-        <h2>نظام واضح، ونتيجة تقدر تشوفها</h2>
-        <p>قبل ما تبدأ تسوي اختبار تحديد مستوى، وبعدها كل مستوى له شهر وله شهادة.</p>
-      </div>
-      <div class="facts">
-        <div><b>4 أسابيع</b><span>مدة كل مستوى</span></div>
-        <div><b>ساعة ونص</b><span>يومياً من الأحد للخميس</span></div>
-        <div><b>مباشرة</b><span>كل الحصص لايف، مو مسجّلة</span></div>
-        <div><b>يومين لأسبوع</b><span>وتصدر شهادتك المعتمدة</span></div>
+    <div class="head">
+      <span class="k">كل الدورات</span>
+      <h2>كل المستويات وكل اللغات، في مكان واحد</h2>
+      <p>اختر طريقة الدراسة اللي تناسبك. أسعار الدورات عن بُعد معروضة، والحضوري نرسل لك تفاصيله على الواتساب.</p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs">
+      <span class="tab-pill" id="pill"></span>
+      <button class="tab" role="tab" aria-selected="true" aria-controls="pRemote" id="tRemote">عن بُعد</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="pOnsite" id="tOnsite">حضوري في مكة</button>
+    </div>
+
+    <div class="panel" id="pRemote" role="tabpanel" aria-labelledby="tRemote">
+      <div class="sub"><div><h3>مستويات الإنجليزي — كل مستوى لحاله</h3><p>11 مستوى من التأسيس للعاشر · السعر لكل مستوى</p></div>
+        <div class="arrows"><button type="button" id="lvNext" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" id="lvPrev" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div></div>
+      <div class="levels" id="levels"></div>
+      <div class="sub"><div><h3>لغات ثانية</h3><p>بنفس النظام: حصص مباشرة وشهادة معتمدة · السعر للمستوى</p></div></div>
+      <div class="langs" id="langs"></div>
+      <div class="sub"><div><h3>برامج متخصصة</h3></div></div>
+      <div class="special">
+        <article class="sp"><div class="im"><img src="https://nilover.sa/wp-content/uploads/2026/02/%D8%A7%D9%8A%D9%84%D8%AA%D8%B322-1.png" alt="تحضير الآيلتس" loading="lazy"></div><div class="bd"><h4>تحضير الآيلتس IELTS</h4><p>جهّز نفسك للاختبار للدراسة والابتعاث والعمل.</p><div class="pr"><span><b>1,000</b> ر.س</span><a href="#book" class="mini-btn" data-course="تحضير الآيلتس" data-mode="عن بعد">احجز</a></div></div></article>
+        <article class="sp"><div class="im"><img src="https://nilover.sa/wp-content/uploads/2026/02/%D8%AF%D8%A8%D9%84%D9%88%D9%85.png" alt="دبلوم اللغة الإنجليزية" loading="lazy"></div><div class="bd"><h4>دبلوم اللغة الإنجليزية</h4><p>برنامج متكامل عن بُعد من الأساس للاحتراف.</p><div class="pr"><span><b>15,550</b> ر.س<s>25,000</s></span><a href="#book" class="mini-btn" data-course="الدبلوم عن بعد" data-mode="عن بعد">احجز</a></div></div></article>
       </div>
     </div>
-    <figure class="reveal-img"><img src="https://nilover.sa/wp-content/uploads/2026/03/%D8%B5%D9%88%D8%B1%D8%A9-%D9%85%D8%B5%D8%BA%D8%B1%D8%A9-2-1.png" alt="طالب يستلم شهادته المعتمدة من معهد نيلوفر" loading="lazy"></figure>
+
+    <div class="panel" id="pOnsite" role="tabpanel" aria-labelledby="tOnsite" hidden>
+      <div class="onsite" id="onsite"></div>
+      <p class="branch-note">الدورات الحضورية متاحة في فرعين بمكة المكرمة: <b>الشوقية</b> (حي الملك فهد) و<b>الشرائع</b> (شارع صلاح الدين). اضغط "اسأل عن السعر" ونرسل لك المواعيد والأسعار على الواتساب.</p>
+    </div>
   </div>
 </section>
 
-<!-- ====================== 5) فيديو المبنى — بيكبر لملء الشاشة ====================== -->
+<!-- ====================== 6) جولة داخل المعهد ====================== -->
 <style>
-.place{position:relative;height:100vh;height:100svh;background:var(--bg);overflow:hidden}
-.place .frame{position:absolute;inset:0;clip-path:inset(14% 12% 14% 12% round 24px);will-change:clip-path}
-.place video{width:100%;height:100%;object-fit:cover;background:var(--navy)}
-.place .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(7,26,48,.85),rgba(7,26,48,.15) 60%)}
-.place .copy{position:absolute;inset-inline:0;bottom:clamp(2rem,8vh,5rem);color:#fff;opacity:0}
-.place h2{font-size:clamp(2.2rem,5vw,4rem);max-width:14ch}
-.place p{color:#D6E4EE;max-width:34rem;margin-top:.8rem;font-size:1.08rem}
-.branches{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:1.4rem;font-weight:600}
-.branches span{display:flex;align-items:center;gap:.5rem}
-.branches span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mint)}
+.tour{background:var(--navy);color:#fff;overflow:hidden}
+.tour .head p{color:#B5C8D6}
+.tour .head .k{color:var(--mint)}
+.screen{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:16/9;background:#000;box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
+.screen video{width:100%;height:100%;object-fit:cover}
+.ctrl{position:absolute;inset-inline:0;bottom:0;display:flex;align-items:center;gap:.8rem;padding:1rem 1.2rem;background:linear-gradient(to top,rgba(7,26,48,.85),transparent)}
+.ctrl button{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.95);color:var(--navy);display:grid;place-items:center;flex:none}
+.ctrl button svg{width:20px;height:20px}
+.bar{flex:1;height:4px;background:rgba(255,255,255,.25);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--mint)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;margin-top:1.6rem;color:#D6E4EE;font-weight:600}
+.chips span{display:flex;align-items:center;gap:.5rem}
+.chips span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mint)}
 </style>
-<section class="place" id="place">
-  <div class="frame" id="placeFrame">
-    <video id="placeVid" src="https://nilover.sa/wp-content/uploads/2026/09/Img-4416.mp4#t=4" muted loop playsinline preload="metadata"></video>
-    <div class="shade"></div>
-  </div>
-  <div class="copy wrap" id="placeCopy">
-    <h2>معهد حقيقي، تقدر تزوره</h2>
-    <p>مو مجرد صفحة على النت. عندنا فرعين في مكة المكرمة، وفريق يستقبلك ويرتب لك كل شيء من أول زيارة.</p>
-    <div class="branches"><span>فرع الشوقية — حي الملك فهد</span><span>فرع الشرائع — شارع صلاح الدين</span></div>
+<section class="sec tour" id="tour">
+  <div class="wrap">
+    <div class="head">
+      <span class="k">جولة داخل المعهد</span>
+      <h2>شوف المكان قبل ما تزوره</h2>
+      <p>معهد حقيقي بفرعين في مكة المكرمة — هذي لقطات من الاستقبال والممرات وشعارنا على الجدار.</p>
+    </div>
+    <div class="screen" id="screen">
+      <video id="tourVid" src="https://nilover.sa/wp-content/uploads/2026/09/Img-4416.mp4#t=3" muted loop playsinline preload="metadata"></video>
+      <div class="ctrl">
+        <button type="button" id="tPlay" aria-label="تشغيل أو إيقاف"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+        <button type="button" id="tSound" aria-label="الصوت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4zM23 9l-6 6M17 9l6 6"/></svg></button>
+        <div class="bar"><i id="tBar"></i></div>
+      </div>
+    </div>
+    <div class="chips"><span>فرع الشوقية — حي الملك فهد، خلف النوري</span><span>فرع الشرائع — شارع صلاح الدين</span></div>
   </div>
 </section>
 
-<!-- ====================== 6) آراء الطلاب — من جوجل ====================== -->
+<!-- ====================== 7) آراء الطلاب ====================== -->
 <style>
 .reviews{background:var(--bg2);overflow:hidden}
 .score{display:flex;align-items:center;gap:1rem;justify-content:center;margin-top:-1.2rem;margin-bottom:3rem;font-weight:600}
-.score b{font-family:var(--kufi);font-size:2.4rem;line-height:1}
+.score b{font-family:var(--disp);font-size:2.6rem;line-height:1}
 .score small{display:block;color:var(--muted);font-weight:400;font-size:.88rem}
 .rows{display:grid;gap:1.2rem}
 .row{display:flex;gap:1.2rem;width:max-content}
@@ -358,16 +517,13 @@ h3{font-weight:600;line-height:1.4}
     <p>تقييمات حقيقية كتبها طلاب وأولياء أمور على جوجل.</p>
   </div>
   <div class="score"><b>5.0</b><div><span class="stars">★★★★★</span><small>تقييمات جوجل</small></div></div>
-  <div class="rows">
-    <div class="row" id="row1"></div>
-    <div class="row" id="row2"></div>
-  </div>
+  <div class="rows"><div class="row" id="row1"></div><div class="row" id="row2"></div></div>
 </section>
 
-<!-- ====================== 7) المعلمات ====================== -->
+<!-- ====================== 8) المعلمات ====================== -->
 <style>
 .teach .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(2rem,6vw,5rem);align-items:center}
-.player{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:848/480;background:var(--navy)}
+.player{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:848/480;background:var(--navy)}
 .player video{width:100%;height:100%;object-fit:cover}
 .player button{position:absolute;bottom:1rem;inset-inline-start:1rem;display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.95);color:var(--navy);border-radius:999px;min-height:44px;padding:0 1.1rem;font-weight:600;font-size:.92rem}
 .player button svg{width:18px;height:18px}
@@ -380,15 +536,12 @@ h3{font-weight:600;line-height:1.4}
 </style>
 <section class="sec teach">
   <div class="wrap">
-    <div class="player reveal-img">
+    <div class="player">
       <video id="teachVid" src="https://nilover.sa/wp-content/uploads/2026/02/WhatsApp-Video-2026-02-03-at-1.23.13-PM.mp4" muted loop playsinline preload="metadata"></video>
-      <button id="unmute" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>شغّل الصوت</button>
+      <button id="unmute" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg><span>شغّل الصوت</span></button>
     </div>
     <div>
-      <div class="head" style="margin-bottom:0">
-        <span class="k">معلماتنا</span>
-        <h2>تتعلم من ناس تتكلمها كل يوم</h2>
-      </div>
+      <div class="head" style="margin-bottom:0"><span class="k">معلماتنا</span><h2>تتعلم من ناس تتكلمها كل يوم</h2></div>
       <ul>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><div><b>ناطقات أصليات وسعوديات</b><span>لهجة أمريكية وبريطانية، وشرح يوصل بالعربي لما تحتاجه.</span></div></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><div><b>حصص تفاعلية</b><span>تتكلم وتشارك داخل الحصة، مو بس تسمع.</span></div></li>
@@ -398,62 +551,16 @@ h3{font-weight:600;line-height:1.4}
   </div>
 </section>
 
-<!-- ====================== 8) دورات أخرى ====================== -->
-<style>
-.more{background:var(--bg2)}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
-.card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
-.card .im{aspect-ratio:1;overflow:hidden;background:#7ED6C8}
-.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.card:hover .im img{transform:scale(1.04)}
-.card .bd{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
-.card h3{font-size:1.1rem}
-.card small{color:var(--muted);font-size:.88rem}
-.card .pr{margin-top:auto;padding-top:.7rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem}
-.card .pr b{font-family:var(--kufi);font-size:1.5rem}
-.card .pr s{color:var(--muted);font-size:.85rem;text-decoration-color:var(--coral);margin-inline-start:.4rem}
-.card .pr a{min-height:44px;display:inline-flex;align-items:center;padding:0 1rem;border-radius:10px;border:1.5px solid var(--navy);font-weight:600;font-size:.9rem}
-.card .pr a:hover{background:var(--navy);color:#fff}
-.remote{margin-top:2.4rem;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.6rem;display:grid;grid-template-columns:auto repeat(3,1fr);gap:1rem 2rem;align-items:center}
-.remote h3{font-size:1.1rem}
-.remote div{border-inline-start:1px solid var(--line);padding-inline-start:1.4rem}
-.remote div b{font-family:var(--kufi);font-size:1.4rem}
-.remote div s{color:var(--muted);font-size:.85rem;text-decoration-color:var(--coral);margin-inline-start:.4rem}
-.remote div small{display:block;color:var(--muted);font-size:.86rem}
-@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.remote{grid-template-columns:1fr}.remote div{border:0;padding:0;border-top:1px solid var(--line);padding-top:.8rem}}
-@media(max-width:520px){.card .pr{flex-wrap:wrap}.card .pr a{width:100%;justify-content:center}}
-</style>
-<section class="sec more" id="more">
-  <div class="wrap">
-    <div class="head">
-      <span class="k">دورات أخرى</span>
-      <h2>IELTS، دبلوم، ولغات ثانية</h2>
-      <p>كلها عن بُعد، بنفس النظام: حصص مباشرة وشهادة معتمدة.</p>
-    </div>
-    <div class="cards" id="moreCards">
-      <article class="card"><div class="im"><img src="https://nilover.sa/wp-content/uploads/2026/02/%D8%A7%D9%8A%D9%84%D8%AA%D8%B322-1.png" alt="التحضير لاختبار IELTS" loading="lazy"></div><div class="bd"><h3>التحضير لاختبار IELTS</h3><small>للدراسة والابتعاث والعمل</small><div class="pr"><span><b>1,000</b> ر.س</span><a href="#book" data-course="التحضير لاختبار IELTS">احجز</a></div></div></article>
-      <article class="card"><div class="im"><img src="https://nilover.sa/wp-content/uploads/2026/02/%D8%AF%D8%A8%D9%84%D9%88%D9%85.png" alt="دبلوم اللغة الإنجليزية" loading="lazy"></div><div class="bd"><h3>دبلوم اللغة الإنجليزية</h3><small>برنامج متكامل عن بُعد</small><div class="pr"><span><b>15,550</b> ر.س<s>25,000</s></span><a href="#book" data-course="الدبلوم عن بعد">احجز</a></div></div></article>
-      <article class="card"><div class="im"><img src="https://nilover.sa/wp-content/uploads/2026/02/اللغة-الفرنسية.png" alt="اللغة الفرنسية" loading="lazy"></div><div class="bd"><h3>الفرنسية · الإسبانية</h3><small>المستوى عن بُعد</small><div class="pr"><span><b>550</b> ر.س<s>950</s></span><a href="#book" data-course="لغة أخرى عن بعد">احجز</a></div></div></article>
-      <article class="card"><div class="im"><img src="https://nilover.sa/wp-content/uploads/2026/02/الكورية-1.png" alt="اللغة الكورية" loading="lazy"></div><div class="bd"><h3>الكورية · الصينية · الأوردو</h3><small>المستوى عن بُعد</small><div class="pr"><span><b>550</b> ر.س<s>950</s></span><a href="#book" data-course="لغة أخرى عن بعد">احجز</a></div></div></article>
-    </div>
-    <div class="remote">
-      <h3>مستويات الإنجليزي<br>عن بُعد (بالمستوى)</h3>
-      <div><b>650</b> ر.س<s>1,200</s><small>مبتدئ — من التأسيس إلى المستوى 3</small></div>
-      <div><b>700</b> ر.س<s>1,300</s><small>متوسط — المستويات 4 إلى 6</small></div>
-      <div><b>750</b> ر.س<s>1,400</s><small>متقدم — المستويات 7 إلى 10</small></div>
-    </div>
-  </div>
-</section>
-
 <!-- ====================== 9) الحجز ====================== -->
 <style>
+.book{background:var(--bg2)}
 .book .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(2rem,6vw,5rem);align-items:start}
 .steps{list-style:none;display:grid;gap:1.4rem;counter-reset:s;margin-top:.4rem}
 .steps li{display:grid;grid-template-columns:40px 1fr;gap:1rem}
-.steps li::before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;font-family:var(--kufi);font-weight:700;font-size:1.1rem}
+.steps li::before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:50%;background:#fff;color:var(--teal);display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:1.1rem;border:1px solid var(--line)}
 .steps b{display:block;font-weight:600}
 .steps span{color:var(--muted);font-size:.96rem}
-form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.5rem,4vw,2.6rem);display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1rem;box-shadow:0 30px 60px -45px rgba(11,36,64,.5)}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.5rem,4vw,2.6rem);display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1rem;box-shadow:0 30px 60px -45px rgba(11,36,64,.5)}
 .f{display:grid;gap:.4rem}.f.full{grid-column:1/-1}
 .f>label,.f>.lbl{font-weight:600;font-size:.95rem}
 input,select{font:inherit;font-size:16px;min-height:54px;padding:0 1rem;border:1.5px solid #D3DEDC;border-radius:12px;background:#fff;color:var(--navy);width:100%}
@@ -476,11 +583,7 @@ form .btn{width:100%;min-height:58px;font-size:1.1rem}
 <section class="sec book" id="book">
   <div class="wrap">
     <div>
-      <div class="head" style="margin-bottom:2rem">
-        <span class="k">احجز مقعدك</span>
-        <h2>الدفعة الجاية تبدأ قريب</h2>
-        <p>المقاعد في كل دفعة محدودة. اترك بياناتك ويتواصل معك فريق المعهد على الواتساب.</p>
-      </div>
+      <div class="head" style="margin-bottom:2rem"><span class="k">احجز مقعدك</span><h2>الدفعة الجاية تبدأ قريب</h2><p>المقاعد في كل دفعة محدودة. اترك بياناتك ويتواصل معك فريق المعهد على الواتساب.</p></div>
       <ol class="steps">
         <li><div><b>سجّل بياناتك</b><span>دقيقة وحدة، هنا جنبك.</span></div></li>
         <li><div><b>اختبار تحديد المستوى</b><span>عشان تبدأ من المكان الصح.</span></div></li>
@@ -492,25 +595,13 @@ form .btn{width:100%;min-height:58px;font-size:1.1rem}
       <div class="f"><label for="fp">رقم الجوال</label><input id="fp" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05XXXXXXXX" dir="ltr" style="text-align:right" required><span class="err" id="e-phone"></span></div>
       <div class="f full"><span class="lbl">طريقة الدراسة</span>
         <div class="seg">
-          <label><input type="radio" name="mode" value="حضوري - فرع الشوقية" checked><span>حضوري<br>الشوقية</span></label>
+          <label><input type="radio" name="mode" value="حضوري - فرع الشوقية"><span>حضوري<br>الشوقية</span></label>
           <label><input type="radio" name="mode" value="حضوري - فرع الشرائع"><span>حضوري<br>الشرائع</span></label>
-          <label><input type="radio" name="mode" value="عن بعد"><span>عن بُعد</span></label>
+          <label><input type="radio" name="mode" value="عن بعد" checked><span>عن بُعد</span></label>
         </div>
       </div>
-      <div class="f full"><label for="fc">الدورة</label>
-        <select id="fc" name="course">
-          <option>مو متأكد — أبي اختبار تحديد مستوى</option>
-          <option>باقة المبتدئ (التأسيس + 1–3)</option>
-          <option>باقة المتوسط (4–6)</option>
-          <option>باقة المتقدم (7–10)</option>
-          <option>مستوى إنجليزي عن بعد</option>
-          <option>التحضير لاختبار IELTS</option>
-          <option>الدبلوم عن بعد</option>
-          <option>لغة أخرى عن بعد</option>
-        </select>
-      </div>
-      <div class="f full"><button type="submit" class="btn btn-book">أكّد حجزك على واتساب
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button></div>
+      <div class="f full"><label for="fc">الدورة</label><select id="fc" name="course"></select></div>
+      <div class="f full"><button type="submit" class="btn btn-book">أكّد حجزك على واتساب <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button></div>
       <p class="note">بيفتح لك واتساب برسالة جاهزة فيها بياناتك — اضغط إرسال وبس.</p>
       <p class="ok" id="ok" role="status">وصلتنا بياناتك. لو ما انفتح الواتساب <a href="#" id="okWa" style="color:var(--teal);font-weight:600;text-decoration:underline">اضغط هنا</a>.</p>
     </form>
@@ -519,7 +610,6 @@ form .btn{width:100%;min-height:58px;font-size:1.1rem}
 
 <!-- ====================== 10) الأسئلة الشائعة ====================== -->
 <style>
-.faq{background:var(--bg2)}
 .faq .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(2rem,6vw,5rem);align-items:start}
 .qa{border-bottom:1px solid var(--line)}
 .qa:first-child{border-top:1px solid var(--line)}
@@ -534,11 +624,7 @@ form .btn{width:100%;min-height:58px;font-size:1.1rem}
 </style>
 <section class="sec faq" id="faq">
   <div class="wrap">
-    <div class="head">
-      <span class="k">الأسئلة الشائعة</span>
-      <h2>قبل ما تحجز</h2>
-      <p>ما لقيت جوابك؟ <a href="#" class="js-wa" data-cta="faq_wa" style="color:var(--teal);font-weight:600;text-decoration:underline">اسألنا على الواتساب</a></p>
-    </div>
+    <div class="head"><span class="k">الأسئلة الشائعة</span><h2>قبل ما تحجز</h2><p>ما لقيت جوابك؟ <a href="#" class="js-wa" data-cta="faq_wa" style="color:var(--teal);font-weight:600;text-decoration:underline">اسألنا على الواتساب</a></p></div>
     <div id="faqList"></div>
   </div>
 </section>
@@ -546,19 +632,19 @@ form .btn{width:100%;min-height:58px;font-size:1.1rem}
 <!-- ====================== 11) الختام ====================== -->
 <style>
 .final{background:var(--navy);color:#fff;text-align:center;position:relative;overflow:hidden}
-.final h2{font-size:clamp(2.3rem,5.4vw,4.3rem);max-width:15ch;margin-inline:auto}
+.final h2{font-size:clamp(2.4rem,5.6vw,4.4rem);max-width:15ch;margin-inline:auto}
 .final h2 span{color:var(--mint)}
 .final p{color:#B5C8D6;margin:1.1rem auto 2.3rem;max-width:32rem;font-size:1.08rem}
 .final .ctas{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem}
+.final .mini-plane{position:absolute;width:130px;top:7%;left:0;opacity:.85;z-index:0}
+.final .wrap{position:relative;z-index:1}
 </style>
-<section class="sec final">
+<section class="sec final" id="final">
+  <svg class="mini-plane" id="miniPlane" viewBox="0 0 580 190" aria-hidden="true"></svg>
   <div class="wrap">
     <h2>استثمر في نفسك اليوم، <span>وابنِ مستقبلك</span></h2>
     <p>شهر واحد يكفي تحس بالفرق. احجز مقعدك الحين، ونرتب لك اختبار تحديد المستوى.</p>
-    <div class="ctas">
-      <a href="#book" class="btn btn-book" data-cta="final">احجز مقعدك</a>
-      <a href="#" class="btn btn-line js-wa" data-cta="final_wa">كلّمنا واتساب</a>
-    </div>
+    <div class="ctas"><a href="#book" class="btn btn-book" data-cta="final">احجز مقعدك</a><a href="#" class="btn btn-line js-wa" data-cta="final_wa">كلّمنا واتساب</a></div>
   </div>
 </section>
 </main>
@@ -567,7 +653,7 @@ form .btn{width:100%;min-height:58px;font-size:1.1rem}
 <style>
 footer{background:var(--ink);color:#A9BFCF;padding:3rem 0 7rem;font-size:.95rem}
 footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}
-footer h4{color:#fff;font-size:1.02rem;font-weight:600;margin-bottom:.7rem}
+footer h4{color:#fff;font-size:1.05rem;font-family:var(--disp);margin-bottom:.7rem}
 footer a{color:#fff}
 footer a:hover{color:var(--mint)}
 .soc{display:flex;gap:.5rem;margin-top:.9rem}
@@ -605,21 +691,61 @@ footer a:hover{color:var(--mint)}
     <p class="copy">© <span id="yr"></span> معهد نيلوفر الرائد للغات</p>
   </div>
 </footer>
-<div class="sticky" id="sticky">
-  <a href="#book" class="btn btn-book" data-cta="sticky">احجز مقعدك</a>
-  <a href="#" class="btn btn-line js-wa" data-cta="sticky_wa">واتساب</a>
-</div>
+<div class="sticky" id="sticky"><a href="#book" class="btn btn-book" data-cta="sticky">احجز مقعدك</a><a href="#" class="btn btn-line js-wa" data-cta="sticky_wa">واتساب</a></div>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js"></script>
 <script>
 {
 /* ================= إعدادات ================= */
-const WA = "966500877392";
-const WA_MSG = "السلام عليكم، شفت عرض دورات الإنجليزي وأبي أعرف التفاصيل";
-const SHEET_ENDPOINT = ""; /* اختياري: رابط Google Apps Script لحفظ كل lead في شيت */
+const WA="966500877392";
+const WA_MSG="السلام عليكم، شفت عرض دورات نيلوفر وأبي أعرف التفاصيل";
+const SHEET_ENDPOINT=""; /* اختياري: رابط Google Apps Script لحفظ كل lead في شيت */
+const U="https://nilover.sa/wp-content/uploads/";
 
-/* التتبع: Lead عند إرسال الفورم · Contact عند الضغط على واتساب */
+/* ================= بيانات الدورات (من موقع المعهد) ================= */
+const LEVELS=[
+ ["المستوى التأسيسي","مبتدئ","2026/02/مبتدئ-تاسيسي-1.png",650,1200],
+ ["المستوى الأول","مبتدئ","2026/02/مبتدئ-مستوي-اول.png",650,1200],
+ ["المستوى الثاني","مبتدئ","2026/02/مبتدئ-مستوي-ثاني.png",650,1200],
+ ["المستوى الثالث","مبتدئ","2026/02/مبتدئ-مستوي-ثالث.png",650,1200],
+ ["المستوى الرابع","متوسط","2026/02/متوسط-رابع-1.png",700,1300],
+ ["المستوى الخامس","متوسط","2026/02/متوسط-خامس-2.png",700,1300],
+ ["المستوى السادس","متوسط","2026/02/متوسط-سادس-1.png",700,1300],
+ ["المستوى السابع","متقدم","2026/02/متقدم-سابع-1.png",750,1400],
+ ["المستوى الثامن","متقدم","2026/02/متقدم-ثامن-1.png",750,1400],
+ ["المستوى التاسع","متقدم","2026/02/متقدم-تاسع-1.png",750,1400],
+ ["المستوى العاشر","متقدم","2026/02/متقدم-عاشر-1.png",750,1400]
+];
+const LANGS=[["الصينية","2026/02/الصينية.png"],["الإسبانية","2026/02/الاسبانية-1.png"],["الفرنسية","2026/02/اللغة-الفرنسية.png"],["الكورية","2026/02/الكورية-1.png"],["الأوردو","2026/02/الاوردية-2.png"]];
+const ONSITE=[
+ ["برنامج الأطفال","تأسيس ممتع للصغار بأسلوب يناسب أعمارهم.",'<path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/>'],
+ ["المستوى المبتدئ","من التأسيس للمستوى الثالث.",'<path d="M4 19V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6"/>'],
+ ["المستوى المتوسط","المستويات 4 إلى 6 — محادثة وطلاقة.",'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'],
+ ["المستوى المتقدم","المستويات 7 إلى 10 — لغة احترافية.",'<path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/>'],
+ ["الدبلوم","برنامج متكامل للاحتراف.",'<circle cx="12" cy="9" r="6"/><path d="M8.5 13.9L7 22l5-3 5 3-1.5-8.1"/>'],
+ ["تحضير الآيلتس","جاهزية كاملة لاختبار IELTS.",'<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>'],
+ ["اللغات الأخرى","صيني · كوري · إسباني · فرنسي · أوردو",'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3C9.5 5.6 8.2 8.6 8.2 12s1.3 6.4 3.8 9"/>']
+];
+const ACC=[["2026/03/لوجوز.png","المؤسسة العامة للتدريب التقني والمهني",1.7],["2026/10/nilovercollab2.jpg","Cambridge English",1.05],["2026/03/انجلش-uk.png","English UK Partner Agency",1.45],["2026/03/كامبريدج.png","Cambridge Training College Britain",1.35],["2026/10/nilovercollab.jpg","وزارة التعليم",1.1],["2026/03/WhatsApp-Image-2026-03-26-at-4.56.png","Global British Center",1]];
+const fmt=n=>n.toLocaleString('en-US');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+document.getElementById('levels').innerHTML=LEVELS.map(([t,g,img,p,o])=>`<article class="lv"><div class="im"><img src="${U+img}" alt="${esc(t)} عن بعد" loading="lazy"></div><div class="bd"><small>${g}</small><h4>${t}</h4><div class="pr"><span><b>${fmt(p)}</b> ر.س<s>${fmt(o)}</s></span><a href="#book" class="mini-btn" data-course="${esc(t)} عن بعد" data-mode="عن بعد">احجز</a></div></div></article>`).join('');
+document.getElementById('langs').innerHTML=LANGS.map(([t,img])=>`<article class="lang"><div class="im"><img src="${U+img}" alt="اللغة ${t}" loading="lazy"></div><div class="bd"><h4>${t}</h4><div class="pr"><span><b>550</b> ر.س<s>950</s></span><a href="#book" class="mini-btn" data-course="اللغة ${esc(t)} عن بعد" data-mode="عن بعد">احجز</a></div></div></article>`).join('');
+document.getElementById('onsite').innerHTML=ONSITE.map(([t,d,ic])=>`<article class="os"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic}</svg></span><h4>${t}</h4><p>${d}</p><div class="row"><span>الشوقية · الشرائع</span><a href="#book" class="mini-btn" data-course="${esc(t)} (حضوري)" data-mode="حضوري - فرع الشوقية">اسأل عن السعر</a></div></article>`).join('');
+const belt=document.getElementById('belt');
+belt.innerHTML=ACC.map(([img,alt,s])=>`<div class="logo"><img src="${U+img}" alt="${esc(alt)}" style="transform:scale(${s})"></div>`).join('');
+belt.innerHTML+=belt.innerHTML.replace(/<div class="logo">/g,'<div class="logo" aria-hidden="true">');
+
+/* قائمة الدورات في الفورم */
+const sel=document.getElementById('fc');
+const OPTS=["مو متأكد — أبي اختبار تحديد مستوى","باقة المبتدئ عن بعد (التأسيس + 1–3)","باقة المتوسط عن بعد (4–6)","باقة المتقدم عن بعد (7–10)",...LEVELS.map(l=>l[0]+" عن بعد"),...LANGS.map(l=>"اللغة "+l[0]+" عن بعد"),"تحضير الآيلتس","الدبلوم عن بعد",...ONSITE.map(o=>o[0]+" (حضوري)")];
+OPTS.forEach(o=>{const op=document.createElement('option');op.textContent=o;sel.appendChild(op)});
+
+/* ================= التتبع ================= */
 const track=(type,src)=>{
   try{window.fbq&&fbq('track',type,{content_name:src})}catch(e){}
   try{window.snaptr&&snaptr('track',type==='Lead'?'SIGN_UP':'CUSTOM_EVENT_1')}catch(e){}
@@ -630,14 +756,12 @@ const wa=m=>`https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
 document.querySelectorAll('.js-wa').forEach(a=>{a.href=wa(WA_MSG);a.target="_blank";a.rel="noopener";a.addEventListener('click',()=>track('Contact',a.dataset.cta||'wa'))});
 document.getElementById('yr').textContent=new Date().getFullYear();
 
-const sel=document.getElementById('fc');
-document.querySelectorAll('[data-course]').forEach(b=>b.addEventListener('click',()=>{
-  const want=b.dataset.course.includes('عن بعد')&&b.dataset.course.startsWith('مستوى')?'مستوى إنجليزي عن بعد':b.dataset.course;
-  [...sel.options].forEach(o=>{if(o.text===want)sel.value=o.text});
-}));
-
-/* ================= الفورم ================= */
 const form=document.getElementById('leadForm');
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-course]');if(!b)return;
+  [...sel.options].forEach(o=>{if(o.text===b.dataset.course)sel.value=o.text});
+  if(b.dataset.mode)[...form.mode].forEach(r=>{r.checked=r.value===b.dataset.mode});
+});
 form.addEventListener('submit',e=>{
   e.preventDefault();
   const name=form.name.value.trim();
@@ -693,7 +817,7 @@ const FAQ=[
  ["هل يتم تأجيل الاختبار النهائي لو ما قدرت أحضر؟","عدم حضور الاختبار النهائي يُعتبر رسوب، ولا يتم تأجيله أبداً إلا بعذر رسمي يُسلَّم للإدارة."]
 ];
 const fl=document.getElementById('faqList');
-const setH=(el,h)=>window.gsap?gsap.to(el,{height:h,duration:.4,ease:'power2.inOut'}):(el.style.height=h===0?'0':'auto');
+const setH=(el,h)=>window.gsap?gsap.to(el,{height:h,duration:.4,ease:'power2.inOut',onComplete:()=>window.ScrollTrigger&&ScrollTrigger.refresh()}):(el.style.height=h===0?'0':'auto');
 FAQ.forEach(([q,a],i)=>{
   const d=document.createElement('div');d.className='qa';
   const b=document.createElement('button');b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','qa'+i);b.append(q);b.appendChild(document.createElement('i'));
@@ -706,76 +830,155 @@ FAQ.forEach(([q,a],i)=>{
   });
 });
 
-/* ختم "مقبول" في الجواز */
-(function(svg){
-  const c='#D2573A';
-  svg.innerHTML=`<defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/><feComponentTransfer><feFuncA type="table" tableValues="0 .85 .95"/></feComponentTransfer></filter></defs>
-  <g filter="url(#rough)" transform="rotate(-14 100 100)"><circle cx="100" cy="100" r="88" fill="none" stroke="${c}" stroke-width="5"/><circle cx="100" cy="100" r="76" fill="none" stroke="${c}" stroke-width="1.6"/>
-  <path id="arc" d="M100 100 m-63 0 a63 63 0 1 1 126 0" fill="none"/><text font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="3" fill="${c}"><textPath href="#arc" startOffset="50%" text-anchor="middle">NILOVER · APPROVED</textPath></text>
-  <text x="100" y="114" text-anchor="middle" font-family="Reem Kufi,sans-serif" font-weight="700" font-size="36" fill="${c}">مقبول</text>
-  <text x="100" y="146" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2" fill="${c}">MAKKAH</text></g>`;
-})(document.getElementById('heroStamp'));
+/* ================= التبويبات ================= */
+const tabs=[document.getElementById('tRemote'),document.getElementById('tOnsite')],pill=document.getElementById('pill');
+const placePill=t=>{pill.style.width=t.offsetWidth+'px';pill.style.left=t.offsetLeft+'px'};
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>{x.setAttribute('aria-selected',x===t);document.getElementById(x.getAttribute('aria-controls')).hidden=x!==t});
+  placePill(t);
+  const pnl=document.getElementById(t.getAttribute('aria-controls'));
+  if(window.gsap)gsap.from(pnl.querySelectorAll('.lv,.lang,.sp,.os'),{y:30,opacity:0,stagger:.04,duration:.6,ease:'power3.out'});
+  window.ScrollTrigger&&ScrollTrigger.refresh();
+}));
+addEventListener('load',()=>placePill(tabs[0]));placePill(tabs[0]);addEventListener('resize',()=>placePill(tabs.find(t=>t.getAttribute('aria-selected')==='true')));
 
-/* فيديو المعلمات: صوت */
+/* أسهم المستويات */
+const lv=document.getElementById('levels');
+document.getElementById('lvNext').onclick=()=>lv.scrollBy({left:-lv.clientWidth*.8,behavior:'smooth'});
+document.getElementById('lvPrev').onclick=()=>lv.scrollBy({left:lv.clientWidth*.8,behavior:'smooth'});
+
+/* ختم "مقبول" */
+document.getElementById('heroStamp').innerHTML=`<defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/><feComponentTransfer><feFuncA type="table" tableValues="0 .85 .95"/></feComponentTransfer></filter></defs><g filter="url(#rough)" transform="rotate(-14 100 100)"><circle cx="100" cy="100" r="88" fill="none" stroke="#D2573A" stroke-width="5"/><circle cx="100" cy="100" r="76" fill="none" stroke="#D2573A" stroke-width="1.6"/><path id="arc" d="M100 100 m-63 0 a63 63 0 1 1 126 0" fill="none"/><text font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="3" fill="#D2573A"><textPath href="#arc" startOffset="50%" text-anchor="middle">NILOVER · APPROVED</textPath></text><text x="100" y="114" text-anchor="middle" font-family="El Messiri,sans-serif" font-weight="700" font-size="38" fill="#D2573A">مقبول</text><text x="100" y="146" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" letter-spacing="2" fill="#D2573A">MAKKAH</text></g>`;
+
+/* ================= الفيديوهات ================= */
 const tv=document.getElementById('teachVid'),um=document.getElementById('unmute');
-um.addEventListener('click',()=>{tv.muted=!tv.muted;tv.currentTime=tv.muted?tv.currentTime:0;tv.play().catch(()=>{});um.lastChild.textContent=tv.muted?'شغّل الصوت':'اكتم الصوت'});
-
-/* الفيديوهات تشتغل بس وهي ظاهرة */
-const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else v.pause()}),{threshold:.25});
-document.querySelectorAll('video').forEach(v=>io.observe(v));
+um.addEventListener('click',()=>{tv.muted=!tv.muted;if(!tv.muted)tv.currentTime=0;tv.play().catch(()=>{});um.querySelector('span').textContent=tv.muted?'شغّل الصوت':'اكتم الصوت'});
+const vid=document.getElementById('tourVid'),bar=document.getElementById('tBar'),tp=document.getElementById('tPlay'),ts=document.getElementById('tSound');
+const PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
+const SOFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4zM23 9l-6 6M17 9l6 6"/></svg>',SON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>';
+let userPaused=false;
+vid.addEventListener('play',()=>tp.innerHTML=PAUSE);vid.addEventListener('pause',()=>tp.innerHTML=PLAY);
+vid.addEventListener('timeupdate',()=>{if(vid.duration)bar.style.width=(vid.currentTime/vid.duration*100)+'%'});
+tp.onclick=()=>{if(vid.paused){userPaused=false;vid.play().catch(()=>{})}else{userPaused=true;vid.pause()}};
+ts.onclick=()=>{vid.muted=!vid.muted;ts.innerHTML=vid.muted?SOFF:SON;if(vid.paused)vid.play().catch(()=>{})};
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!(v===vid&&userPaused))v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+[vid,tv].forEach(v=>io.observe(v));
 
 /* زر الموبايل الثابت */
 const sticky=document.getElementById('sticky'),bookSec=document.getElementById('book');
 addEventListener('scroll',()=>{const r=bookSec.getBoundingClientRect();sticky.classList.toggle('show',scrollY>520&&!(r.top<innerHeight&&r.bottom>0))},{passive:true});
 
-/* ================= الحركة (GSAP) ================= */
+/* ================= الحركة ================= */
+document.getElementById('miniPlane').innerHTML=document.getElementById('plane').innerHTML;
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(window.gsap&&!calm){
-  gsap.registerPlugin(ScrollTrigger);
+const intro=document.getElementById('intro');
+const unlock=()=>{document.body.classList.remove('locked')};
 
-  /* 1) الجواز بيتفتح + الختم */
+if(!window.gsap||calm){
+  intro.remove();unlock();
+} else {
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.SplitText)gsap.registerPlugin(SplitText);
+
+  /* سكرول ناعم */
+  let lenis=null;
+  if(window.Lenis){
+    lenis=new Lenis({lerp:.1,smoothWheel:true});
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+    lenis.stop();
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();lenis.scrollTo(id,{offset:-80,duration:1.4})}}));
+  }
+
+  /* الجواز — يبدأ بعد المقدمة */
   gsap.set('#ppBook',{rotateY:-8,rotateX:4});
-  gsap.timeline({delay:.3})
-    .from('.passport',{y:40,opacity:0,duration:.8,ease:'power3.out'})
-    .to('#ppCover',{rotateY:-178,duration:1.3,ease:'power3.inOut'},'+=.1')
+  gsap.set('.hero-copy > *',{y:24,opacity:0});gsap.set('.passport',{y:40,opacity:0});
+  const heroTL=gsap.timeline({paused:true})
+    .to('.hero-copy > *',{y:0,opacity:1,stagger:.08,duration:.8,ease:'power3.out'})
+    .to('.passport',{y:0,opacity:1,duration:.8,ease:'power3.out'},0)
+    .to('#ppCover',{rotateY:-178,duration:1.3,ease:'power3.inOut'},.5)
     .to('#ppBook',{rotateY:0,rotateX:0,duration:1.3,ease:'power3.inOut'},'<')
     .set('#ppCover',{display:'none'})
     .from('#heroStamp',{scale:2.6,opacity:0,rotation:-30,duration:.35,ease:'power4.in'},'-=.2')
-    .to('#ppBook',{x:-3,y:2,duration:.06,yoyo:true,repeat:1})
-    .from('.hero-copy > *',{y:24,opacity:0,stagger:.08,duration:.8,ease:'power3.out'},.15);
+    .to('#ppBook',{x:-3,y:2,duration:.06,yoyo:true,repeat:1});
 
-  /* ظهور العناوين واللوجوهات */
-  gsap.utils.toArray('.head').forEach(h=>gsap.from(h.children,{y:28,opacity:0,stagger:.08,duration:.8,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 85%'}}));
-  gsap.from('.logos > *',{y:16,opacity:0,stagger:.08,duration:.6,ease:'power2.out',scrollTrigger:{trigger:'.trust',start:'top 90%'}});
-  gsap.utils.toArray('.reveal-img').forEach(f=>gsap.fromTo(f,{clipPath:'inset(12% 12% 12% 12% round 20px)'},{clipPath:'inset(0% 0% 0% 0% round 20px)',ease:'none',scrollTrigger:{trigger:f,start:'top 90%',end:'top 35%',scrub:true}}));
-  gsap.from('.facts > div',{y:24,opacity:0,stagger:.1,duration:.7,ease:'power3.out',scrollTrigger:{trigger:'.facts',start:'top 85%'}});
-  gsap.from('.card',{y:40,opacity:0,stagger:.1,duration:.8,ease:'power3.out',scrollTrigger:{trigger:'#moreCards',start:'top 85%'}});
+  /* 0) مقدمة الطيارة */
+  const plane=document.getElementById('plane');
+  const pw=()=>plane.getBoundingClientRect().width;
+  const endIntro=()=>{
+    gsap.to(intro,{yPercent:-100,duration:1,ease:'power4.inOut',onComplete:()=>{intro.remove();unlock();lenis&&lenis.start();ScrollTrigger.refresh()}});
+    heroTL.delay(.45).play();
+  };
+  gsap.set(plane,{x:innerWidth+40,y:30,rotation:-3});
+  const introTL=gsap.timeline({onComplete:endIntro});
+  const nameEl=document.getElementById('iName'),trailEl=document.getElementById('trail');
+  const sync=()=>{ /* الاسم يتكتب ورا ذيل الطيارة بالظبط */
+    const tail=plane.getBoundingClientRect().right-pw()*.12, r=nameEl.getBoundingClientRect();
+    const k=Math.min(100,Math.max(0,(tail-r.left)/r.width*100));
+    nameEl.style.clipPath=`inset(-20% 0 -20% ${k}%)`;
+    trailEl.style.transform=`scaleX(${Math.min(1,Math.max(0,(innerWidth-tail)/innerWidth))})`;
+  };
+  introTL
+    .to(plane,{x:()=>-pw()-60,duration:3,ease:'power1.inOut',onUpdate:sync},0)
+    .to(plane,{y:-8,rotation:2,duration:1.5,ease:'sine.inOut',yoyo:true,repeat:1},0)
+    .to('#iHi',{opacity:1,y:0,duration:.6},.5)
+    .to('#iSub',{opacity:1,duration:.8},2.2)
+    .to('#trail',{opacity:0,duration:.6},2.9)
+    .to({},{duration:.45});
+  document.getElementById('skip').addEventListener('click',()=>{introTL.progress(1);nameEl.style.clipPath='none'});
+
+  /* عناوين الأقسام: كلمة كلمة */
+  document.querySelectorAll('main .head h2').forEach(h=>{
+    if(window.SplitText){const s=new SplitText(h,{type:'words',mask:'words'});gsap.from(s.words,{yPercent:110,duration:.9,stagger:.06,ease:'power4.out',scrollTrigger:{trigger:h,start:'top 86%'}})}
+    else gsap.from(h,{y:30,opacity:0,duration:.8,scrollTrigger:{trigger:h,start:'top 86%'}});
+  });
+  document.querySelectorAll('main .head').forEach(hd=>gsap.from(hd.querySelectorAll('.k,p'),{y:18,opacity:0,stagger:.1,duration:.7,ease:'power3.out',scrollTrigger:{trigger:hd,start:'top 86%'}}));
+
+  /* 2) شريط الاعتمادات */
+  const bw=()=>belt.scrollWidth/2;
+  const beltTw=gsap.fromTo(belt,{x:0},{x:()=>bw(),duration:()=>bw()/45,ease:'none',repeat:-1});
+  belt.addEventListener('mouseenter',()=>gsap.to(beltTw,{timeScale:.15,duration:.5}));
+  belt.addEventListener('mouseleave',()=>gsap.to(beltTw,{timeScale:1,duration:.5}));
+  gsap.from('.belt',{y:50,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'#acc',start:'top 80%'}});
+
+  /* 3) ليش نيلوفر: خط بيتملى والأيقونات تنور */
+  gsap.to('#railFill',{scaleY:1,ease:'none',scrollTrigger:{trigger:'#reasons',start:'top 65%',end:'bottom 55%',scrub:.5}});
+  document.querySelectorAll('.reason').forEach(r=>{
+    ScrollTrigger.create({trigger:r,start:'top 62%',onEnter:()=>r.classList.add('on'),onLeaveBack:()=>r.classList.remove('on')});
+    gsap.from(r,{x:-30,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:r,start:'top 88%'}});
+  });
+  gsap.fromTo('.why-media figure',{clipPath:'inset(10% 10% 10% 10% round 24px)'},{clipPath:'inset(0% 0% 0% 0% round 24px)',ease:'none',scrollTrigger:{trigger:'.why-media',start:'top 90%',end:'top 35%',scrub:true}});
+  gsap.from('.why-badge',{y:30,opacity:0,duration:.8,ease:'back.out(1.6)',scrollTrigger:{trigger:'.why-media',start:'top 60%'}});
+  gsap.from('.facts > div',{y:24,opacity:0,stagger:.1,duration:.7,ease:'power3.out',scrollTrigger:{trigger:'.facts',start:'top 88%'}});
 
   const mm=gsap.matchMedia();
-  /* 2) الباقات: تمرير أفقي مثبّت (ديسكتوب) */
+  /* 4) الباقات: تمرير أفقي مثبّت */
   mm.add('(min-width:901px)',()=>{
-    const track=document.getElementById('track');
-    const dist=()=>track.scrollWidth-innerWidth;
-    gsap.to(track,{x:()=>dist(),ease:'none',scrollTrigger:{trigger:'#trackWrap',start:'top 16%',end:()=>'+='+dist(),pin:true,scrub:.6,invalidateOnRefresh:true,
-      onUpdate:s=>gsap.set('#progBar',{scaleX:s.progress})}});
+    const tr=document.getElementById('track');
+    const dist=()=>tr.scrollWidth-innerWidth;
+    gsap.to(tr,{x:()=>dist(),ease:'none',scrollTrigger:{trigger:'#trackWrap',start:'top 16%',end:()=>'+='+dist(),pin:true,scrub:.6,invalidateOnRefresh:true,onUpdate:s=>gsap.set('#progBar',{scaleX:s.progress})}});
   });
-  mm.add('(max-width:900px)',()=>{
-    gsap.utils.toArray('.pack').forEach(p=>gsap.from(p,{y:40,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:p,start:'top 88%'}}));
-  });
+  mm.add('(max-width:900px)',()=>{gsap.utils.toArray('.pack').forEach(p=>gsap.from(p,{y:40,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:p,start:'top 88%'}}))});
 
-  /* 3) فيديو المبنى بيكبر لملء الشاشة */
-  gsap.timeline({scrollTrigger:{trigger:'#place',start:'top top',end:'+=120%',pin:true,scrub:.6}})
-    .to('#placeFrame',{clipPath:'inset(0% 0% 0% 0% round 0px)',ease:'none'})
-    .fromTo('#placeVid',{scale:1.15},{scale:1,ease:'none'},0)
-    .to('#placeCopy',{opacity:1,y:0,duration:.35},.6)
-    .from('#placeCopy',{y:40,duration:.35},.6);
+  /* 5) كروت الدورات */
+  gsap.from('#levels .lv',{x:-40,opacity:0,stagger:.06,duration:.7,ease:'power3.out',scrollTrigger:{trigger:'#levels',start:'top 85%'}});
+  gsap.from('#langs .lang',{y:40,opacity:0,stagger:.07,duration:.7,ease:'power3.out',scrollTrigger:{trigger:'#langs',start:'top 88%'}});
+  gsap.from('.sp',{y:40,opacity:0,stagger:.1,duration:.7,ease:'power3.out',scrollTrigger:{trigger:'.special',start:'top 88%'}});
 
-  /* 4) شريط الآراء */
-  const loop=(el,dir)=>{const w=el.scrollWidth/2;return gsap.fromTo(el,{x:dir>0?0:w},{x:dir>0?w:0,duration:w/40,ease:'none',repeat:-1})};
+  /* 6) الجولة: الشاشة تكبر وتقرب */
+  gsap.fromTo('#screen',{scale:.86,borderRadius:40},{scale:1,borderRadius:24,ease:'none',scrollTrigger:{trigger:'#screen',start:'top 95%',end:'top 30%',scrub:true}});
+
+  /* 7) شريط الآراء */
+  const loop=(el,dir)=>{const w=()=>el.scrollWidth/2;return gsap.fromTo(el,{x:dir>0?0:w()},{x:dir>0?w():0,duration:w()/40,ease:'none',repeat:-1})};
   const t1=loop(r1,1),t2=loop(r2,-1);
-  [r1,r2].forEach((r,i)=>{const t=i?t2:t1;r.addEventListener('mouseenter',()=>t.timeScale(.15));r.addEventListener('mouseleave',()=>t.timeScale(1))});
-} else {
-  document.getElementById('placeFrame').style.clipPath='none';document.getElementById('placeCopy').style.opacity=1;
+  [[r1,t1],[r2,t2]].forEach(([r,t])=>{r.addEventListener('mouseenter',()=>gsap.to(t,{timeScale:.12,duration:.4}));r.addEventListener('mouseleave',()=>gsap.to(t,{timeScale:1,duration:.4}))});
+
+  /* 8) المعلمات + الفورم */
+  gsap.fromTo('.player',{clipPath:'inset(12% 12% 12% 12% round 22px)'},{clipPath:'inset(0% 0% 0% 0% round 22px)',ease:'none',scrollTrigger:{trigger:'.player',start:'top 92%',end:'top 40%',scrub:true}});
+  gsap.from('#leadForm',{y:50,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'#leadForm',start:'top 85%'}});
+
+  /* 11) طيارة صغيرة في الختام */
+  gsap.fromTo('#miniPlane',{x:innerWidth+200},{x:-220,ease:'none',scrollTrigger:{trigger:'#final',start:'top bottom',end:'bottom top',scrub:true}});
 }
 }
 </script>
