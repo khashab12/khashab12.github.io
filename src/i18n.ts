@@ -271,14 +271,6 @@ const ar = {
         "title": "عائشة إبراهيم — موقع لخبيرة تسويق",
         "body": "موقع شخصي لاستشارية تسويق في السعودية: نظامها التسويقي خطوة بخطوة، المكالمة الاستكشافية، الأسئلة الشائعة، والحجز عبر واتساب. حركة GSAP كاملة، بهوية البراند (الأسود والبرتقالي)."
       },
-      "pfdu": {
-        "title": "Plumber From Down Under — قبل وبعد",
-        "body": "تصوّر لموقع جديد لشركة سباكة في أريزونا، بدل موقعهم القديم الذي لا يناسب شاشة الجوال: زر اتصال ثابت، طلب تسعيرة مجانية يصلهم برسالة، ومساعد سريع لحالات التسريب والانسداد. بلوجو الكنغر وألوانهم نفسها."
-      },
-      "texas": {
-        "title": "Texas Quality AC & Heating — موقع تكييف وتدفئة",
-        "body": "تصوّر لموقع جديد لشركة تكييف في تكساس: ثرموستات تفاعلي، صور أعمالهم الحقيقية، آراء عملائهم، التمويل والماركات التي يركّبونها. مصمم للجوال أولًا مع حركة GSAP."
-      },
       "tiffany": {
         "title": "تيفاني كلينك — موقع عيادة بثلاثة فروع",
         "body": "موقع لعيادة جلدية وتجميل وأسنان في الرياض: الخدمات والأسعار لكل فرع، العروض، الأطباء، الأسئلة الشائعة، والحجز عبر واتساب الفرع. عربي وإنجليزي، بهوية العيادة (البيج والذهبي)."
@@ -627,14 +619,6 @@ const en: Dict = {
       "aisha": {
         "title": "Aisha Ibrahim — a marketing consultant’s site",
         "body": "A personal site for a marketing consultant in Saudi Arabia: her marketing system step by step, the discovery call, FAQ, and booking on WhatsApp. Full GSAP motion, in her black & orange identity."
-      },
-      "pfdu": {
-        "title": "Plumber From Down Under — before & after",
-        "body": "A redesign concept for an Arizona plumbing company whose current site doesn’t fit a phone: a sticky call bar, a free-estimate form that texts them, and a quick helper for leaks and clogs. Same kangaroo logo, same colors."
-      },
-      "texas": {
-        "title": "Texas Quality AC & Heating — HVAC website",
-        "body": "A redesign concept for a Texas HVAC company: an interactive thermostat, their real job photos, customer reviews, financing and the brands they install. Mobile-first, with GSAP motion."
       },
       "tiffany": {
         "title": "Tiffany Clinic — a three-branch clinic website",

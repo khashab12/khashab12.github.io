@@ -11,15 +11,13 @@ import { Marquee } from './Marquee'
 
 const ConceptModal = lazy(() => import('./ConceptModal').then((mod) => ({ default: mod.ConceptModal })))
 
-type FeaturedId = 'tiffany' | 'aisha' | 'pfdu' | 'texas' | 'damas' | 'volt' | 'rukn' | 'lion' | 'bot' | 'library'
+type FeaturedId = 'tiffany' | 'aisha' | 'damas' | 'volt' | 'rukn' | 'lion' | 'bot' | 'library'
 type Featured = { id: FeaturedId; by: 'mohamed' | 'yousef'; real: boolean; concept?: boolean; url?: string; tags: string[]; tone: string }
 
 /** Best first. Each card stacks over the previous one while scrolling. */
 const FEATURED: Featured[] = [
   { id: 'tiffany', by: 'mohamed', real: true, url: 'https://khashab12.github.io/menus/tiffany-t4c8/', tags: ['Clinic', 'Multi-branch', 'AR / EN', 'WhatsApp booking'], tone: '#b89b67' },
   { id: 'aisha', by: 'mohamed', real: true, url: 'https://khashab12.github.io/aisha-ibrahim/', tags: ['Personal brand', 'GSAP', 'RTL', 'WhatsApp booking'], tone: '#f2861e' },
-  { id: 'pfdu', by: 'mohamed', real: false, concept: true, url: 'https://khashab12.github.io/menus/pfdu-r7k3/', tags: ['Before / After', 'Mobile-first', 'GSAP', 'USA'], tone: '#0aa8d9' },
-  { id: 'texas', by: 'mohamed', real: false, concept: true, url: 'https://khashab12.github.io/menus/texasquality-x9m2/', tags: ['Redesign', 'Mobile-first', 'GSAP', 'USA'], tone: '#1f5aa8' },
   { id: 'damas', by: 'mohamed', real: true, url: 'https://www.ksadamas.com/', tags: ['Next.js', 'TypeScript', 'react-pageflip', 'RTL'], tone: '#a60e16' },
   { id: 'lion', by: 'mohamed', real: true, tags: ['Shopify', 'Horizon theme', 'Liquid'], tone: '#1d4a46' },
   { id: 'volt', by: 'yousef', real: false, url: demoUrl('volt'), tags: ['E-commerce', 'Cart', 'Wishlist', 'Accounts'], tone: '#e8553a' },
@@ -134,33 +132,6 @@ function Visual({ f }: { f: Featured }) {
       <div className="relative flex h-full items-center justify-center overflow-hidden bg-[radial-gradient(120%_90%_at_70%_20%,#3a2210_0%,#150d08_55%,#0b0806_100%)] p-6">
         <span aria-hidden className="absolute -end-10 -top-16 size-72 rounded-full bg-[#f2861e] opacity-25 blur-3xl" />
         <VideoPhone name="aisha" className="relative h-[92%] max-h-[540px]" />
-      </div>
-    )
-  if (f.id === 'texas')
-    return (
-      <div className="relative flex h-full items-center justify-center overflow-hidden bg-gradient-to-br from-[#0b1d36] via-[#132b4f] to-[#1f5aa8] p-6">
-        <span aria-hidden className="absolute -bottom-20 -start-10 size-72 rounded-full bg-[#d6485f] opacity-25 blur-3xl" />
-        <VideoPhone name="texas" className="relative h-[92%] max-h-[540px]" />
-      </div>
-    )
-  if (f.id === 'pfdu')
-    return (
-      <div className="relative flex h-full items-center justify-center gap-4 overflow-hidden bg-gradient-to-br from-[#0aa8d9] to-[#077aa3] p-4 sm:gap-6 sm:p-6">
-        <figure className="relative w-[52%] max-w-[340px] -rotate-3">
-          <figcaption className="mb-2 font-display text-xs font-bold uppercase tracking-widest text-white/85">{t.work.before}</figcaption>
-          <div className="overflow-hidden rounded-lg border border-white/30 shadow-2xl grayscale-[35%]">
-            <div className="flex items-center gap-1 bg-[#e8e8ea] px-2 py-1.5" dir="ltr">
-              <span className="size-2 rounded-full bg-[#ff5f57]" />
-              <span className="size-2 rounded-full bg-[#febc2e]" />
-              <span className="size-2 rounded-full bg-[#28c840]" />
-            </div>
-            <img src={asset('work/pfdu-before.webp')} alt="" loading="lazy" className="block w-full" />
-          </div>
-        </figure>
-        <figure className="flex h-[92%] max-h-[520px] flex-col items-center">
-          <figcaption className="mb-2 font-display text-xs font-bold uppercase tracking-widest text-[#d8f2b0]">{t.work.after}</figcaption>
-          <VideoPhone name="pfdu" className="h-full min-h-0" />
-        </figure>
       </div>
     )
   if (f.id === 'damas')
