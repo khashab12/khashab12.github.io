@@ -9,7 +9,7 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:url" content="https://khashab12.github.io/twotabs/"><meta property="og:site_name" content="Two Tabs">
 <meta property="og:title" content="Two Tabs"><meta property="og:description" content="نصمّم ونبني مواقع للعيادات والمطاعم والمتاجر.">
-<meta property="og:image" content="https://khashab12.github.io/twotabs/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://khashab12.github.io/twotabs/og-twotabs.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07191d">
 <style>
 @font-face{font-family:V;font-weight:400;src:url(fonts/vazirmatn-arabic-400-normal.woff2);unicode-range:U+0600-06FF,U+FB50-FEFF,U+200C-200F;font-display:swap}
@@ -92,6 +92,13 @@ section{padding:var(--sec) var(--pad)}.in{max-width:1328px;margin:auto}.sub{colo
 </ul></div></section>
 
 <style>
+.menus{padding-inline:0;padding-top:0}.menus .in{padding-inline:var(--pad);max-width:calc(1328px + 2*var(--pad))}
+.shelf{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:40px max(var(--pad),calc((100vw - 1328px)/2)) 40px;scroll-padding-inline:max(var(--pad),calc((100vw - 1328px)/2));scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}.shelf a{flex:0 0 min(46vw,232px);scroll-snap-align:start;border-radius:28px;overflow:hidden;background:var(--up)}.shelf a:nth-child(even){margin-top:40px;margin-bottom:-40px}.shelf img{width:100%;aspect-ratio:480/862;object-fit:cover}
+</style>
+<section class="menus" id="menus"><div class="in"><h2 data-en="Menu designs you can open and try">أشكال منيو تفتحها وتجرّبها</h2><p class="sub" data-en="Each place gets a menu in its own identity. These are samples, without real names.">لكل مكان منيو بهويته. هذه نماذج تجريبية، بدون أسماء حقيقية.</p></div><div class="shelf" id="shelf" tabindex="0"></div></section>
+
+<style>
 .more{background:var(--up)}.grid{display:grid;gap:40px;margin-top:40px}.grid a{text-decoration:none;display:block}.grid .im{overflow:hidden;border-radius:16px}.grid .im img{border-radius:0!important}.grid img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:16px}
 .grid b{font-weight:500;font-size:19px;display:block;margin-top:12px;line-height:1.5}.grid span{color:var(--mu);font-size:16px}
 @media(min-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 32px}.grid a:first-child{grid-column:1/-1}.grid a:first-child img{aspect-ratio:16/8.6}.grid .im{border-radius:24px}}
@@ -141,6 +148,8 @@ function go(i){cur=i;const p=P[i];bgs.forEach((b,k)=>b.classList.toggle('on',k==
 tabs.forEach((t,i)=>t.onclick=()=>go(i));
 new IntersectionObserver(([e])=>{const v=vids[cur];if(calm)return;e.isIntersecting?v.play().catch(()=>{}):v.pause()}).observe($('#phone'));
 const T='https://khashab12.github.io/team/y/',D=[['raqy','راقي','Raqy','متجر ملابس رجالية','Menswear store'],['volt','ڤولت','Volt','متجر موبايلات','Phone store'],['hekaya','حكاية','Hekaya','مكتبة كتب','Bookshop'],['sekka','سكّة','Sekka','رحلات داخل مصر','Trips across Egypt'],['azm','عزم','Azm','صالة رياضية','Gym']];
+const C=[4,9,10,31,16,13,19,35,28,11,36,23,24,37,27,2,38,3];
+function shelf(){$('#shelf').replaceChildren(...C.map((n,i)=>{const a=document.createElement('a'),m=new Image;a.href=`/concepts/${n}/`;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',(L=='ar'?'نموذج منيو ':'Menu sample ')+(i+1));m.src=`/concepts/${n}/cover.webp`;m.loading='lazy';m.alt='';a.append(m);return a}))}
 function grid(){$('#grid').replaceChildren(...D.map(d=>{const a=document.createElement('a'),m=new Image,b=document.createElement('b'),s=document.createElement('span');a.href=T+d[0]+'/index.html';a.target='_blank';a.rel='noopener';m.src=`media/${d[0]}.webp`;m.loading='lazy';m.alt='';b.textContent=L=='ar'?d[1]:d[2];s.textContent=L=='ar'?d[3]:d[4];const w=document.createElement('div');w.className='im';w.append(m);a.append(w,b,s);return a}))}
 /* One motion: scrolling pulls the two tabs apart. Everything else only follows it. */
 if(!calm){
@@ -151,6 +160,7 @@ if(!calm){
   const hr=$('#hero').getBoundingClientRect();if(hr.bottom>0){const p=near($('#hero'),'p',cl(-hr.top/hr.height));$('.hero h1').style.transform=innerWidth<900?`translateY(${-p*40}px)`:'';$('.hero h1').style.opacity=1-p*1.4;$('.shot').style.transform=`translateY(${-p*70}px)`;bgs.forEach(b=>b.style.transform=`scale(${1+p*.12})`)}
   $$('.duo').forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>h+300)return;const q=1-ez(near(e,'p',seen(e,.96,.3))),w=e.offsetWidth,[a,b]=e.children;a.style.transform=`translate(${d*q*w*.18}px,${q*w*.09}px) scale(${1-q*.06})`;b.style.transform=`translate(${-d*q*w*.25}px,${-q*w*.09}px) scale(${1-q*.06})`});
   $$('.grid .im img').forEach(e=>{const r=e.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>h)return;e.style.transform=`scale(${1.14-.14*ez(near(e,'p',seen(e.parentNode,1,.35)))})`});
+  const sh=$('#shelf'),k=1-ez(near(sh,'p',seen(sh,1,.4)));[...sh.children].forEach((e,i)=>e.style.transform=k?`translateY(${(i%2?1:-1)*k*56}px)`:'');
   const u=$('.us'),q=1-ez(near(u,'p',seen(u,.95,.4)));$('#wm').style.transform=`translateY(${q*54}px)`;$('#wy').style.transform=innerWidth<900?`translate(${-d*q*44}px,${-q*54}px)`:`translate(${d*q*-120}px,${-q*40}px)`;
   const g=$('.big'),z=1-ez(near(g,'p',seen(g,1.02,.72)));$('.big .mk').style.setProperty('--q',z);
   if(run)requestAnimationFrame(frame);else on=0};
@@ -171,7 +181,7 @@ const ro=new ResizeObserver(lenses);$$('.glass').forEach(e=>ro.observe(e));
 $$('[data-en]').forEach(e=>e.dataset.ar=e.textContent);
 function lang(l){L=l;const d=document.documentElement,ar=l=='ar';d.lang=l;d.dir=ar?'rtl':'ltr';$$('[data-en]').forEach(e=>e.textContent=e.dataset[l]);$('#lang').textContent=ar?'EN':'عربي';$('#lang').setAttribute('aria-label',ar?'English':'العربية');
  const m=encodeURIComponent(ar?'السلام عليكم، أرغب في نموذج مجاني لموقع. اسم المشروع: ':'Hello, I would like a free website sample. Business name: ');$('#wm').href='https://wa.me/201559683122?text='+m;$('#wy').href='https://wa.me/201041466567?text='+m;$('#wa').href='https://wa.me/201559683122?text='+encodeURIComponent(ar?'السلام عليكم، لدي وكالة تسويق وأرغب في معرفة تفاصيل الشراكة.':'Hello, I run a marketing agency and would like to hear about a partnership.');
- grid();go(cur);window.ttKick&&ttKick();try{localStorage.setItem('tt-lang',l)}catch{}}
+ grid();shelf();go(cur);window.ttKick&&ttKick();try{localStorage.setItem('tt-lang',l)}catch{}}
 $('#lang').onclick=()=>lang(L=='ar'?'en':'ar');let f='ar';try{f=localStorage.getItem('tt-lang')||'ar'}catch{}const q=new URLSearchParams(location.search).get('lang');lang(q=='en'||q=='ar'?q:f);
 }
 </script>
