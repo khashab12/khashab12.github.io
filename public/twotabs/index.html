@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Tabs | مواقع للعيادات والمطاعم والمتاجر</title>
+<meta name="description" content="نصمّم ونبني مواقع للعيادات والمطاعم والمتاجر في السعودية ومصر.">
+<link rel="canonical" href="https://khashab12.github.io/twotabs/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:url" content="https://khashab12.github.io/twotabs/"><meta property="og:site_name" content="Two Tabs">
+<meta property="og:title" content="Two Tabs"><meta property="og:description" content="نصمّم ونبني مواقع للعيادات والمطاعم والمتاجر.">
+<meta property="og:image" content="https://khashab12.github.io/twotabs/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07191d">
+<style>
+@font-face{font-family:V;font-weight:400;src:url(fonts/vazirmatn-arabic-400-normal.woff2);unicode-range:U+0600-06FF,U+FB50-FEFF,U+200C-200F;font-display:swap}
+@font-face{font-family:V;font-weight:500;src:url(fonts/vazirmatn-arabic-500-normal.woff2);unicode-range:U+0600-06FF,U+FB50-FEFF,U+200C-200F;font-display:swap}
+@font-face{font-family:V;font-weight:700;src:url(fonts/vazirmatn-arabic-700-normal.woff2);unicode-range:U+0600-06FF,U+FB50-FEFF,U+200C-200F;font-display:swap}
+@font-face{font-family:V;font-weight:400;src:url(fonts/vazirmatn-latin-400-normal.woff2);unicode-range:U+0-24F,U+2010-206F;font-display:swap}
+@font-face{font-family:V;font-weight:500;src:url(fonts/vazirmatn-latin-500-normal.woff2);unicode-range:U+0-24F,U+2010-206F;font-display:swap}
+@font-face{font-family:V;font-weight:700;src:url(fonts/vazirmatn-latin-700-normal.woff2);unicode-range:U+0-24F,U+2010-206F;font-display:swap}
+/* Identity: two overlapping tabs, the place and its site. One dark petrol, one typeface, spacing in steps of 8. */
+:root{--bg:#07191d;--up:#0d272c;--ln:#1f3e44;--tx:#f2f5f4;--mu:#a3b8b9;--pad:20px;--sec:80px}
+@media(min-width:900px){:root{--pad:56px;--sec:144px}}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--bg)}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--tx);font:400 17px/1.7 V,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}img,video{display:block}a{color:inherit}button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+h1,h2{font-weight:500;text-wrap:balance}h2{font-size:clamp(28px,4vw,52px);line-height:1.35}h3{font-weight:500;font-size:clamp(21px,1.9vw,27px);line-height:1.45}
+[lang=en] h1,[lang=en] h2{line-height:1.2}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+section{padding:var(--sec) var(--pad)}.in{max-width:1328px;margin:auto}.sub{color:var(--mu);margin-top:12px;max-width:34em}
+.glass{position:relative;isolation:isolate;border-radius:999px;background:rgba(255,255,255,var(--ga,.1));-webkit-backdrop-filter:blur(12px) saturate(1.7) brightness(1.12);backdrop-filter:blur(12px) saturate(1.7) brightness(1.12);box-shadow:0 12px 32px rgba(0,0,0,.28)}
+.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 1.5px 1.5px 1px -1px rgba(255,255,255,.85),inset -1.5px -1.5px 1px -1px rgba(255,255,255,.6),inset 0 0 0 .5px rgba(255,255,255,.28),inset 0 8px 16px -10px rgba(255,255,255,.4),inset 0 -8px 16px -10px rgba(255,255,255,.28)}
+@media (prefers-reduced-transparency:reduce){.glass{background:var(--up)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+/* the mark */
+.mk{display:block;position:relative;width:1.5em;height:1.14em;flex:none}.mk::before,.mk::after{content:"";position:absolute;width:.64em;height:.98em;border-radius:.2em;border:.11em solid currentColor}.mk::before{left:.12em;top:0}.mk::after{right:.12em;bottom:0;background:currentColor}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:fixed;z-index:20;top:12px;inset-inline:var(--pad);display:flex;justify-content:space-between;gap:8px}
+.bar .glass{min-height:48px;display:flex;align-items:center;--ga:.12}.bar .logo{padding:0 18px 0 14px;font-weight:700;font-size:18px;text-decoration:none;direction:ltr;gap:6px;white-space:nowrap}
+.bar nav{padding:0 6px;gap:2px}.bar nav>*{min-height:36px;padding:0 14px;display:grid;place-items:center;border-radius:999px;font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap}.bar .go{background:var(--tx);color:var(--bg)}
+@media(max-width:899px){.bar .w{display:none}}
+.veil{position:fixed;z-index:19;top:0;inset-inline:0;height:112px;background:linear-gradient(var(--bg) 46%,rgba(7,25,29,0));opacity:0;transition:opacity .3s;pointer-events:none}.veil.on{opacity:1}
+.hero{position:relative;display:flex;flex-direction:column;height:100svh;min-height:620px;max-height:1000px;padding:80px var(--pad) 0;overflow:hidden}
+.bg{position:absolute;inset:0;opacity:0;transition:opacity .6s}.bg.on{opacity:1}.bg img{width:100%;height:100%;object-fit:cover}.hero::after{content:"";position:absolute;z-index:4;inset:auto 0 0;height:26%;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero h1{position:relative;z-index:2;font-size:clamp(28px,8vw,36px);line-height:1.34}
+.shot{position:relative;z-index:3;flex:1;margin-top:20px;min-height:0}
+.phone{--w:min(66vw,292px);position:absolute;top:0;left:50%;width:var(--w);transform:translateX(-50%);display:block;border-radius:calc(var(--w)*.15);background:#050505;padding:calc(var(--w)*.026);box-shadow:0 0 0 1px #46585a,0 0 0 2.5px #0c1416,0 40px 80px rgba(0,0,0,.6)}
+.sc{display:block;position:relative;width:100%;aspect-ratio:720/1558;border-radius:calc(var(--w)*.125);overflow:hidden;background:#18181a}
+.sc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}.sc video.on{opacity:1}
+@media(max-width:899px){.sc video:nth-child(2){transform:translateY(-13%)}}
+.dock{position:absolute;z-index:5;bottom:20px;inset-inline:var(--pad);display:grid;justify-items:center}
+.seg{--ga:.1;display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:392px;min-height:60px;padding:6px}.seg button{position:relative;z-index:2;border-radius:999px;font-weight:500;font-size:16px;white-space:nowrap}
+.th{position:absolute;z-index:1;top:6px;bottom:6px;width:calc((100% - 12px)/3);inset-inline-start:6px;border-radius:999px;background:rgba(255,255,255,.2);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),inset 0 -1px 1px rgba(255,255,255,.25);transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
+.cap{display:none}
+@media(min-width:900px){.hero{display:block}.hero h1{position:absolute;bottom:216px;inset-inline-start:var(--pad);width:min(48vw,680px);font-size:clamp(44px,4.6vw,68px);line-height:1.3}.shot{position:absolute;inset:0;margin:0}.phone{--w:min(26vw,calc(92svh*.462),420px);left:23%;top:auto;bottom:-7%}[dir=ltr] .phone{left:77%}.dock{bottom:56px;justify-items:start}.seg{width:392px}.cap{display:block;position:absolute;z-index:5;bottom:140px;inset-inline-start:var(--pad);font-size:18px}}
+</style>
+<div class="veil" id="veil"></div>
+<header class="bar"><a class="glass logo" href="#top"><i class="mk" aria-hidden="true"></i>Two Tabs</a>
+<nav class="glass"><a class="w" href="#more" data-en="Work">أعمالنا</a><a class="w" href="#terms" data-en="How it works">طريقة العمل</a><button id="lang" type="button" aria-label="English">EN</button><a class="go" href="#talk" data-en="Contact">تواصل معنا</a></nav></header>
+<main id="top">
+<section class="hero" id="hero">
+<div class="bg on"><picture><source media="(min-width:900px)" srcset="media/tiffany-d.webp"><img src="media/tiffany-m.webp" alt=""></picture></div>
+<div class="bg"><picture><source media="(min-width:900px)" srcset="media/damas-d.webp"><img src="media/damas-m.webp" alt=""></picture></div>
+<div class="bg"><picture><source media="(min-width:900px)" srcset="media/aisha-d.webp"><img src="media/aisha-m.webp" alt=""></picture></div>
+<h1 data-en="We design and build websites for clinics, restaurants and shops">نصمّم ونبني مواقع للعيادات والمطاعم والمتاجر</h1>
+<p class="cap" id="cap"></p>
+<div class="shot"><a class="phone" id="phone" target="_blank" rel="noopener" href="https://khashab12.github.io/menus/tiffany-t4c8/"><span class="sc">
+<video class="on" muted loop playsinline preload="auto" poster="media/tiffany-p.webp" src="media/tiffany.mp4"></video>
+<video muted loop playsinline preload="none" poster="media/damas-p.webp" src="media/damas.mp4"></video>
+<video muted loop playsinline preload="none" poster="media/aisha-p.webp" src="media/aisha.mp4"></video></span></a></div>
+<div class="dock"><div class="glass seg" id="seg" role="group"><span class="th" id="th"></span><button type="button" aria-pressed="true" data-en="Tiffany">تيفاني</button><button type="button" aria-pressed="false" data-en="Damas">دمس</button><button type="button" aria-pressed="false" data-en="Aisha">عائشة</button></div></div>
+</section>
+
+<style>
+.pairs{display:grid;gap:64px;margin-top:48px}
+.duo{position:relative;aspect-ratio:1/1.04}.duo img{will-change:transform;position:absolute;object-fit:cover;object-position:top;border-radius:28px}
+.duo img:first-child{inset-inline-start:0;top:0;width:64%;height:84%;object-position:center}
+.duo img:last-child{inset-inline-end:0;bottom:0;width:50%;height:80%;box-shadow:0 0 0 6px var(--bg)}
+.duo img[src*=b2]{width:47%;height:auto}.pairs li>div:last-child{margin-top:20px}.pairs p{color:var(--mu)}
+@media(min-width:900px){.pairs{grid-template-columns:repeat(2,minmax(0,1fr));gap:96px 64px;margin-top:80px}.duo img{border-radius:40px}}
+</style>
+<section class="say"><div class="in"><h2 data-en="Every business has two tabs: the place, and its site. We make them look like one.">لكل مشروع تبويبان: المكان، وموقعه. نجعلهما بهوية واحدة.</h2>
+<ul class="pairs">
+<li><div class="duo"><img src="media/a1.webp" alt="" loading="lazy"><img src="media/a2.webp" alt="" loading="lazy"></div><div><h3 data-en="Websites">مواقع</h3><p data-en="Services, prices, branches and booking on WhatsApp, in Arabic and English.">الخدمات والأسعار والفروع والحجز على واتساب، بالعربي والإنجليزي.</p></div></li>
+<li><div class="duo"><img src="media/b1.webp" alt="" loading="lazy"><img src="media/b2.webp" alt="" loading="lazy"></div><div><h3 data-en="Digital menus">منيو رقمي</h3><p data-en="Opens from a code on the table, in the restaurant’s own look.">يفتح من كود على الطاولة، بهوية المطعم نفسه.</p></div></li>
+<li><div class="duo"><img src="media/c1.webp" alt="" loading="lazy"><img src="media/c2.webp" alt="" loading="lazy"></div><div><h3 data-en="Online stores">متاجر إلكترونية</h3><p data-en="Products organised and ready to sell, on Shopify or custom-built.">منتجات مرتبة وجاهزة للبيع، على Shopify أو ببرمجة خاصة.</p></div></li>
+<li><div class="duo"><img src="media/d1.webp" alt="" loading="lazy"><img src="media/d2.webp" alt="" loading="lazy"></div><div><h3 data-en="WhatsApp replies">رد آلي على واتساب</h3><p data-en="A bot that answers your customers and records their orders.">بوت يرد على عملائك ويسجّل طلباتهم.</p></div></li>
+</ul></div></section>
+
+<style>
+.more{background:var(--up)}.grid{display:grid;gap:40px;margin-top:40px}.grid a{text-decoration:none;display:block}.grid .im{overflow:hidden;border-radius:16px}.grid .im img{border-radius:0!important}.grid img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:16px}
+.grid b{font-weight:500;font-size:19px;display:block;margin-top:12px;line-height:1.5}.grid span{color:var(--mu);font-size:16px}
+@media(min-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 32px}.grid a:first-child{grid-column:1/-1}.grid a:first-child img{aspect-ratio:16/8.6}.grid .im{border-radius:24px}}
+</style>
+<section class="more" id="more"><div class="in"><h2 data-en="Demo sites you can open and use">مواقع تجريبية تفتحها وتستخدمها</h2><p class="sub" data-en="We built these to show what suits each business. The business names are not real.">بنيناها لنوضّح ما يناسب كل نشاط. أسماء المشاريع فيها غير حقيقية.</p><div class="grid" id="grid"></div></div></section>
+
+<style>
+.steps{margin-top:40px;border-top:1px solid var(--ln)}.steps li{padding:20px 0;border-bottom:1px solid var(--ln)}.steps p{color:var(--mu)}
+@media(min-width:900px){.steps li{display:grid;grid-template-columns:1fr 2fr;padding:28px 0}}
+</style>
+<section id="terms"><div class="in"><h2 data-en="You see your site before you pay">ترى موقعك قبل أن تدفع</h2>
+<ol class="steps">
+<li><h3 data-en="Send your business name">أرسل اسم مشروعك</h3><p data-en="With its Instagram account. That is enough to start.">مع حساب إنستقرام. هذا يكفي للبداية.</p></li>
+<li><h3 data-en="Receive a sample">تستلم نموذجًا</h3><p data-en="In your colours and logo, on a link that opens on your phone.">بألوانك وشعارك، على رابط يفتح من جوالك.</p></li>
+<li><h3 data-en="Approve it and we launch">توافق عليه فنطلقه</h3><p data-en="We set up the domain and hosting, and put your business on Google Maps.">نجهّز الدومين والاستضافة، ونضيف نشاطك على خرائط جوجل.</p></li>
+</ol>
+</div></section>
+
+<style>
+.talk{position:relative;padding:var(--sec) var(--pad) 0;overflow:hidden}.talk>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.talk::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--bg),rgba(7,25,29,.35) 30%,rgba(7,25,29,.4) 60%,var(--bg) 88%)}
+.talk .in{position:relative;z-index:2}.talk h2{max-width:14em}
+.us{display:grid;margin-top:40px}.us a{display:grid;align-content:space-between;gap:56px;text-decoration:none;border-radius:32px;padding:26px 24px 24px;width:86%;--ga:.09}
+.us a:first-child{padding-bottom:48px}.us a+a{justify-self:end;margin-top:-28px;background:rgba(242,245,244,.9);color:var(--bg)}
+.us h3{font-size:26px}.us p{line-height:1.6;margin-top:4px}.us .n{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 16px;font-weight:500;font-size:18px}.us .n *{white-space:nowrap}.us bdi{font-weight:400}
+.ag{margin-top:32px}.ag a{text-underline-offset:6px;white-space:nowrap}
+.big .mk::before{transform:translateX(calc(var(--q,0)*.52em))}.big{display:flex;align-items:center;justify-content:center;direction:ltr;gap:.1em;margin-top:72px;font-weight:700;font-size:min(14.8vw,204px);line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.ft{display:flex;justify-content:space-between;gap:16px;padding:24px 0;color:var(--mu);font-size:15px}
+@media(min-width:900px){.us{grid-template-columns:1fr 1fr;margin-top:64px;max-width:1040px}.us a{width:auto;min-height:320px;border-radius:44px;padding:40px}.us a:first-child{padding-bottom:40px;padding-inline-end:104px}.us a+a{margin:64px 0 0;margin-inline-start:-56px;justify-self:stretch}.us h3{font-size:36px}.big{margin-top:120px}}
+</style>
+<section class="talk" id="talk"><picture><source media="(min-width:900px)" srcset="media/wall-d.webp"><img src="media/wall-m.webp" alt="" loading="lazy"></picture>
+<div class="in"><h2 data-en="Send your business name and we’ll prepare a free sample">أرسل اسم مشروعك ونجهّز لك نموذجًا مجانيًا</h2>
+<div class="us"><a class="glass" id="wm" target="_blank" rel="noopener" href="https://wa.me/201559683122"><div><h3 data-en="Mohamed El‑Khashab">محمد الخشاب</h3><p data-en="Websites, menus, Shopify and ads">المواقع والمنيو وShopify والإعلانات</p></div><div class="n"><span data-en="WhatsApp">واتساب</span><bdi dir="ltr">+20 155 968 3122</bdi></div></a>
+<a class="glass" id="wy" target="_blank" rel="noopener" href="https://wa.me/201041466567"><div><h3 data-en="Yousef Samir">يوسف سمير</h3><p data-en="Stores, booking systems and apps">المتاجر وأنظمة الحجز والتطبيقات</p></div><div class="n"><span data-en="WhatsApp">واتساب</span><bdi dir="ltr">+20 104 146 6567</bdi></div></a></div>
+<p class="ag"><span data-en="Marketing agency? We build under your name.">لديك وكالة تسويق؟ نبني الموقع باسم وكالتك.</span> <a id="wa" target="_blank" rel="noopener" href="https://wa.me/201559683122" data-en="Talk to us">كلّمنا</a></p>
+<div class="big" aria-hidden="true"><i class="mk" aria-hidden="true"></i>Two Tabs</div>
+<div class="ft"><span>© 2026 Two Tabs</span><span data-en="Cairo">القاهرة</span></div></div></section>
+</main>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];let L='ar',cur=0;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,vids=$$('#phone video'),bgs=$$('.bg'),tabs=$$('#seg button');
+const P=[{u:'https://khashab12.github.io/menus/tiffany-t4c8/',ar:'تيفاني كلينك، الرياض. موقع لثلاثة فروع بأسعارها وأطبائها.',en:'Tiffany Clinic, Riyadh. One site for three branches, with prices and doctors.'},
+{u:'https://www.ksadamas.com/',ar:'مطعم دمس، الرياض. منيو تُقلَّب صفحاته مثل الكتاب.',en:'Damas Restaurant, Riyadh. A menu whose pages turn like a book.'},
+{u:'https://khashab12.github.io/aisha-ibrahim/',ar:'عائشة إبراهيم، خبيرة تسويق. موقع يشرح طريقتها ويحجز المكالمات.',en:'Aisha Ibrahim, marketing expert. A site that explains her method and books calls.'}];
+function go(i){cur=i;const p=P[i];bgs.forEach((b,k)=>b.classList.toggle('on',k==i));vids.forEach((v,k)=>{v.classList.toggle('on',k==i);if(k==i&&!calm){v.currentTime=0;v.play().catch(()=>{})}else v.pause()});
+ tabs.forEach((t,k)=>t.setAttribute('aria-pressed',k==i));$('#th').style.transform=`translateX(${i*100*(L=='ar'?-1:1)}%)`;const h=$('#phone');h.href=p.u;h.setAttribute('aria-label',(L=='ar'?'افتح الموقع: ':'Open the site: ')+p[L]);$('#cap').textContent=p[L]}
+tabs.forEach((t,i)=>t.onclick=()=>go(i));
+new IntersectionObserver(([e])=>{const v=vids[cur];if(calm)return;e.isIntersecting?v.play().catch(()=>{}):v.pause()}).observe($('#phone'));
+const T='https://khashab12.github.io/team/y/',D=[['raqy','راقي','Raqy','متجر ملابس رجالية','Menswear store'],['volt','ڤولت','Volt','متجر موبايلات','Phone store'],['hekaya','حكاية','Hekaya','مكتبة كتب','Bookshop'],['sekka','سكّة','Sekka','رحلات داخل مصر','Trips across Egypt'],['azm','عزم','Azm','صالة رياضية','Gym']];
+function grid(){$('#grid').replaceChildren(...D.map(d=>{const a=document.createElement('a'),m=new Image,b=document.createElement('b'),s=document.createElement('span');a.href=T+d[0]+'/index.html';a.target='_blank';a.rel='noopener';m.src=`media/${d[0]}.webp`;m.loading='lazy';m.alt='';b.textContent=L=='ar'?d[1]:d[2];s.textContent=L=='ar'?d[3]:d[4];const w=document.createElement('div');w.className='im';w.append(m);a.append(w,b,s);return a}))}
+/* One motion: scrolling pulls the two tabs apart. Everything else only follows it. */
+if(!calm){
+ const cl=x=>Math.max(0,Math.min(1,x)),ez=x=>1-Math.pow(1-x,3),st=new WeakMap();let run=0;
+ const near=(el,k,to)=>{const o=st.get(el)||st.set(el,{}).get(el),v=o[k]===undefined?to:o[k]+(to-o[k])*.16;o[k]=Math.abs(v-to)<.0008?to:v;if(o[k]!==to)run=1;return o[k]};
+ const seen=(el,a,b)=>{const r=el.getBoundingClientRect(),h=innerHeight;return cl((h*a-r.top)/(h*(a-b)))};
+ const frame=()=>{run=0;const d=L=='ar'?-1:1,h=innerHeight;
+  const hr=$('#hero').getBoundingClientRect();if(hr.bottom>0){const p=near($('#hero'),'p',cl(-hr.top/hr.height));$('.hero h1').style.transform=innerWidth<900?`translateY(${-p*40}px)`:'';$('.hero h1').style.opacity=1-p*1.4;$('.shot').style.transform=`translateY(${-p*70}px)`;bgs.forEach(b=>b.style.transform=`scale(${1+p*.12})`)}
+  $$('.duo').forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>h+300)return;const q=1-ez(near(e,'p',seen(e,.96,.3))),w=e.offsetWidth,[a,b]=e.children;a.style.transform=`translate(${d*q*w*.18}px,${q*w*.09}px) scale(${1-q*.06})`;b.style.transform=`translate(${-d*q*w*.25}px,${-q*w*.09}px) scale(${1-q*.06})`});
+  $$('.grid .im img').forEach(e=>{const r=e.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>h)return;e.style.transform=`scale(${1.14-.14*ez(near(e,'p',seen(e.parentNode,1,.35)))})`});
+  const u=$('.us'),q=1-ez(near(u,'p',seen(u,.95,.4)));$('#wm').style.transform=`translateY(${q*54}px)`;$('#wy').style.transform=innerWidth<900?`translate(${-d*q*44}px,${-q*54}px)`:`translate(${d*q*-120}px,${-q*40}px)`;
+  const g=$('.big'),z=1-ez(near(g,'p',seen(g,1.02,.72)));$('.big .mk').style.setProperty('--q',z);
+  if(run)requestAnimationFrame(frame);else on=0};
+ let on=0;const kick=()=>{if(!on){on=1;requestAnimationFrame(frame)}};addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);addEventListener('load',kick);window.ttKick=kick;
+}
+const vl=()=>$('#veil').classList.toggle('on',$('#hero').getBoundingClientRect().bottom<90);addEventListener('scroll',vl,{passive:true});vl();
+/* Liquid Glass refraction: a displacement map shaped like each control bends what is behind its rim */
+const NS='http://www.w3.org/2000/svg',chromium=/Chrome\//.test(navigator.userAgent)&&!matchMedia('(prefers-reduced-transparency:reduce)').matches;let svg;
+function lens(el,i){
+ const w=Math.round(el.offsetWidth),h=Math.round(el.offsetHeight);if(!w||!h||el.dataset.s==w+'x'+h||w*h>4e5)return;el.dataset.s=w+'x'+h;
+ const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d'),im=x.createImageData(w,h),r=Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius)||0,h/2),z=Math.min(20,h*.36);
+ for(let py=0;py<h;py++)for(let px=0;px<w;px++){const X=px+.5,Y=py+.5,cx=Math.max(r,Math.min(w-r,X)),cy=Math.max(r,Math.min(h-r,Y));let dx=X-cx,dy=Y-cy,q=Math.hypot(dx,dy),d=r-q;if(!q||(X>=r&&X<=w-r)||(Y>=r&&Y<=h-r)){const e=[X,w-X,Y,h-Y],k=e.indexOf(Math.min(...e));d=e[k];dx=k==0?-1:k==1?1:0;dy=k==2?-1:k==3?1:0;q=1}const o=(py*w+px)*4;let m=0;if(d<z){const t=1-Math.max(0,d)/z;m=1-Math.sqrt(1-t*t*.98)}im.data[o]=128-dx/q*m*127;im.data[o+1]=128-dy/q*m*127;im.data[o+2]=128;im.data[o+3]=255}
+ x.putImageData(im,0,0);if(!svg){svg=document.createElementNS(NS,'svg');svg.setAttribute('width',0);svg.setAttribute('height',0);svg.style.position='absolute';svg.setAttribute('aria-hidden','true');document.body.append(svg)}
+ $('#lens'+i)?.remove();const f=document.createElementNS(NS,'filter');f.id='lens'+i;for(const[k,v]of Object.entries({x:0,y:0,width:w,height:h,filterUnits:'userSpaceOnUse',primitiveUnits:'userSpaceOnUse','color-interpolation-filters':'sRGB'}))f.setAttribute(k,v);
+ f.innerHTML=`<feImage href="${c.toDataURL()}" x="0" y="0" width="${w}" height="${h}" result="m"/><feGaussianBlur in="SourceGraphic" stdDeviation="2.2" result="b"/><feDisplacementMap in="b" in2="m" scale="72" xChannelSelector="R" yChannelSelector="G" result="d"/><feColorMatrix in="d" type="saturate" values="1.5"/>`;svg.append(f);el.style.backdropFilter=`url(#lens${i})`}
+const lenses=()=>chromium&&$$('.glass:not(.us a+a)').forEach(lens);
+const ro=new ResizeObserver(lenses);$$('.glass').forEach(e=>ro.observe(e));
+$$('[data-en]').forEach(e=>e.dataset.ar=e.textContent);
+function lang(l){L=l;const d=document.documentElement,ar=l=='ar';d.lang=l;d.dir=ar?'rtl':'ltr';$$('[data-en]').forEach(e=>e.textContent=e.dataset[l]);$('#lang').textContent=ar?'EN':'عربي';$('#lang').setAttribute('aria-label',ar?'English':'العربية');
+ const m=encodeURIComponent(ar?'السلام عليكم، أرغب في نموذج مجاني لموقع. اسم المشروع: ':'Hello, I would like a free website sample. Business name: ');$('#wm').href='https://wa.me/201559683122?text='+m;$('#wy').href='https://wa.me/201041466567?text='+m;$('#wa').href='https://wa.me/201559683122?text='+encodeURIComponent(ar?'السلام عليكم، لدي وكالة تسويق وأرغب في معرفة تفاصيل الشراكة.':'Hello, I run a marketing agency and would like to hear about a partnership.');
+ grid();go(cur);window.ttKick&&ttKick();try{localStorage.setItem('tt-lang',l)}catch{}}
+$('#lang').onclick=()=>lang(L=='ar'?'en':'ar');let f='ar';try{f=localStorage.getItem('tt-lang')||'ar'}catch{}const q=new URLSearchParams(location.search).get('lang');lang(q=='en'||q=='ar'?q:f);
+}
+</script>
+</body></html>
